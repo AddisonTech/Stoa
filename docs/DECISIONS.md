@@ -808,3 +808,7 @@ Run once 2026-11-19 as pre-registered (trial 18's rules; specs b11b7f658189d4c8 
 Each passes only drawdown against holding both funds (it holds the funds a third and a twentieth of the time) and the trade count; it fails Sharpe, Sortino, beating cash, the deflated Sharpe, the 25% drawdown cap, the tune windows, the 54% hit rate and the average trade. Both fuels lose on their own (20a: gas -1.06% a trade, oil -0.63%; 20b: gas -0.25%, oil -0.40%). Diagnostics, not graded: BOIL on bullish gas surprises -0.76% a trade over 56, KOLD on bearish ones +0.30% over 32 (median -0.37%).
 
 **In plain words.** A bigger draw than the rebuilt 5-year average does not lead UNG or USO higher, not the next morning and not from 10:35 am on the day; by 10:35 am the report has been out five minutes and what is left does not pay the spread. Nothing is wired into Stoa. Trying again with changes is a new trial.
+
+## Big paper's Linux runs pinned to ubuntu-24.04 (2026-11-30)
+
+GitHub moved ubuntu-latest to Ubuntu 26.04, which has no Python 3.12.10 build, so every big paper run on Linux (EXECUTE, SUMMARY, scoreboard, nightly learning) failed at Set up Python from at least 2026-11-26. The Linux side of bigpaper.yml now runs on ubuntu-24.04, so both sides keep 3.12.10 as the rolling state was built with. Windows runs are unchanged.

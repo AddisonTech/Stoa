@@ -23,7 +23,7 @@ name: bigpaper
 # picks, and its failure leaves the run green.
 # A dry EXECUTE makes the morning's plan as PICKS would, so it runs on Windows too, then
 # runs the plan against a copy of the account in the simulator: no order, nothing saved.
-# EXECUTE, SUMMARY and scoreboard stay on Linux. feed-reset puts the dataset's live state back to the
+# EXECUTE, SUMMARY and scoreboard stay on Linux (ubuntu-24.04: 26.04 has no 3.12.10). feed-reset puts the dataset's live state back to the
 # replay_from commit (docs/RUNBOOK.md 13b).
 # The GitHub crons below are the backup, a few minutes late, in both the EDT and EST slot.
 run-name: >-
@@ -84,7 +84,7 @@ jobs:
       ${{ (contains(fromJSON('["feed","picks","model-check"]'), inputs.job) || inputs.replay != ''
       || (inputs.job == 'execute' && inputs.dry)
       || contains(fromJSON('["22 12 * * 1-5","22 13 * * 1-5","7 13 * * 1-5","7 14 * * 1-5"]'),
-      github.event.schedule)) && 'windows-latest' || 'ubuntu-latest' }}
+      github.event.schedule)) && 'windows-latest' || 'ubuntu-24.04' }}
     timeout-minutes: ${{ inputs.replay != '' && 120 || 45 }}
     defaults:
       run:
