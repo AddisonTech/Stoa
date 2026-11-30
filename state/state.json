@@ -13,9 +13,9 @@
     "equity": "100",
     "benchmark_close": "759.97"
   },
-  "last_close_session": "2026-11-27",
+  "last_close_session": "2026-11-30",
   "last_close_equity": "82.14",
-  "last_benchmark_close": "728.32",
+  "last_benchmark_close": "732.92",
   "decided_sessions": [
     "2026-10-23",
     "2026-10-26",
@@ -41,7 +41,8 @@
     "2026-11-23",
     "2026-11-24",
     "2026-11-25",
-    "2026-11-27"
+    "2026-11-27",
+    "2026-11-30"
   ],
   "executed_sessions": [
     "2026-10-26",
@@ -665,6 +666,19 @@
         "reference_closes": {
           "MTUM": "63.38"
         }
+      },
+      {
+        "session": "2026-11-30",
+        "mode": "paper",
+        "broker_equity": "82.14",
+        "adjusted_equity": "80.609712876501773179",
+        "benchmark_close": "732.92",
+        "trades_closed": 0,
+        "flow": "0",
+        "strategy": "mirror_trial15",
+        "reference_closes": {
+          "MTUM": "65.06"
+        }
       }
     ],
     "cost_drag": "1.530287123498226821",
@@ -684,7 +698,7 @@
   "stop_outs": [],
   "holdings_at_close": {},
   "last_reference_closes": {
-    "MTUM": "63.38"
+    "MTUM": "65.06"
   },
   "cap_raises": [],
   "cap_asks": [],
