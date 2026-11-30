@@ -1,0 +1,52 @@
+{
+ "status": "read",
+ "note": "10 new, 0 failed",
+ "spent_usd": 0.0014217950000000004,
+ "by_symbol": {
+  "AAOI": {
+   "sentiment": -0.1,
+   "materiality": 0.25,
+   "items": 1.0
+  },
+  "AMD": {
+   "sentiment": 0.1,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "AVGO": {
+   "sentiment": 0.2,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "CLSK": {
+   "sentiment": 0.0,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "CORZ": {
+   "sentiment": 0.1,
+   "materiality": 0.5,
+   "items": 1.0
+  },
+  "HUT": {
+   "sentiment": 0.5,
+   "materiality": 0.35,
+   "items": 2.0
+  },
+  "MARA": {
+   "sentiment": 0.3,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "PURR": {
+   "sentiment": 0.0,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "SNDK": {
+   "sentiment": 0.6,
+   "materiality": 0.6,
+   "items": 1.0
+  }
+ }
+}
