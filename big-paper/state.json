@@ -41,7 +41,8 @@
     "2026-11-11",
     "2026-11-12",
     "2026-11-13",
-    "2026-11-30"
+    "2026-11-30",
+    "2026-12-01"
   ],
   "swept_sessions": [
     "2026-10-29",
@@ -69,180 +70,8 @@
     "2026-12-01"
   ],
   "override_sessions": [],
-  "pending_plan": {
-    "plan_id": "9d851bdb40",
-    "strategy": "trial15",
-    "mode": "paper",
-    "decided_session": "2026-11-30",
-    "execute_session": "2026-12-01",
-    "created_at": "2026-12-01T14:04:16.350341Z",
-    "orders": [
-      {
-        "symbol": "AMD",
-        "side": "sell",
-        "notional": null,
-        "qty": "36.650712475",
-        "ref_price": "439.51",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "hold_period",
-        "conviction": null,
-        "thesis": "held one session; not in the new top 5",
-        "client_order_id": "stoa-20261201-AMD-sell-9d851bdb40",
-        "probability": null,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "AVGO",
-        "side": "sell",
-        "notional": null,
-        "qty": "43.83057864",
-        "ref_price": "331.58",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "hold_period",
-        "conviction": null,
-        "thesis": "held one session; not in the new top 5",
-        "client_order_id": "stoa-20261201-AVGO-sell-9d851bdb40",
-        "probability": null,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "CORZ",
-        "side": "sell",
-        "notional": null,
-        "qty": "55.759127",
-        "ref_price": "12.31",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "resize",
-        "conviction": null,
-        "thesis": "picked again; trimmed to its weight",
-        "client_order_id": "stoa-20261201-CORZ-sell-9d851bdb40",
-        "probability": null,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "SNDK",
-        "side": "sell",
-        "notional": null,
-        "qty": "176.638359847",
-        "ref_price": "89.9",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "hold_period",
-        "conviction": null,
-        "thesis": "held one session; not in the new top 5",
-        "client_order_id": "stoa-20261201-SNDK-sell-9d851bdb40",
-        "probability": null,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "VICR",
-        "side": "sell",
-        "notional": null,
-        "qty": "114.984976662",
-        "ref_price": "162.5",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "hold_period",
-        "conviction": null,
-        "thesis": "held one session; not in the new top 5",
-        "client_order_id": "stoa-20261201-VICR-sell-9d851bdb40",
-        "probability": null,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "NOW",
-        "side": "buy",
-        "notional": "15896.32",
-        "qty": null,
-        "ref_price": "90.63",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "trial15_pick",
-        "conviction": null,
-        "thesis": "conviction 0.510, news tone +0.74, articles 1, surprise +0.8, filing tone +0.00, ripple +0.00, last day -2.3%",
-        "client_order_id": "stoa-20261201-NOW-buy-9d851bdb40",
-        "probability": 0.5102383653891137,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "MSTR",
-        "side": "buy",
-        "notional": "15896.32",
-        "qty": null,
-        "ref_price": "85.3",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "trial15_pick",
-        "conviction": null,
-        "thesis": "conviction 0.507, news tone +0.00, articles 0, surprise +0.0, filing tone +0.00, ripple +0.12, last day -2.5%",
-        "client_order_id": "stoa-20261201-MSTR-buy-9d851bdb40",
-        "probability": 0.507198240934842,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "ASML",
-        "side": "buy",
-        "notional": "15896.32",
-        "qty": null,
-        "ref_price": "1316.99",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "trial15_pick",
-        "conviction": null,
-        "thesis": "conviction 0.499, news tone -0.00, articles 1, surprise -0.5, filing tone +0.00, ripple +0.00, last day -0.7%",
-        "client_order_id": "stoa-20261201-ASML-buy-9d851bdb40",
-        "probability": 0.49916455786961467,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "CDW",
-        "side": "buy",
-        "notional": "15896.32",
-        "qty": null,
-        "ref_price": "170.01",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "trial15_pick",
-        "conviction": null,
-        "thesis": "conviction 0.497, news tone +0.86, articles 1, surprise +1.3, filing tone +0.00, ripple +0.09, last day -5.0%",
-        "client_order_id": "stoa-20261201-CDW-buy-9d851bdb40",
-        "probability": 0.4972376356289496,
-        "sector": null,
-        "max_weight": null
-      }
-    ],
-    "equity_at_decide": "81103.71",
-    "kill_switch": false,
-    "reserves": []
-  },
+  "pending_plan": null,
   "positions_meta": {
-    "SNDK": {
-      "entry_session": "2026-11-30",
-      "entry_price": "89.26",
-      "entry_atr": "0",
-      "ref_session": null,
-      "ref_close": null,
-      "stop_price": null
-    },
-    "AMD": {
-      "entry_session": "2026-11-30",
-      "entry_price": "430.189181",
-      "entry_atr": "0",
-      "ref_session": null,
-      "ref_close": null,
-      "stop_price": null
-    },
     "CORZ": {
       "entry_session": "2026-11-30",
       "entry_price": "11.98",
@@ -251,17 +80,33 @@
       "ref_close": null,
       "stop_price": null
     },
-    "VICR": {
-      "entry_session": "2026-11-30",
-      "entry_price": "137.12",
+    "NOW": {
+      "entry_session": "2026-12-01",
+      "entry_price": "90.612801",
       "entry_atr": "0",
       "ref_session": null,
       "ref_close": null,
       "stop_price": null
     },
-    "AVGO": {
-      "entry_session": "2026-11-30",
-      "entry_price": "323.748635",
+    "MSTR": {
+      "entry_session": "2026-12-01",
+      "entry_price": "85.86",
+      "entry_atr": "0",
+      "ref_session": null,
+      "ref_close": null,
+      "stop_price": null
+    },
+    "ASML": {
+      "entry_session": "2026-12-01",
+      "entry_price": "1306.003261",
+      "entry_atr": "0",
+      "ref_session": null,
+      "ref_close": null,
+      "stop_price": null
+    },
+    "CDW": {
+      "entry_session": "2026-12-01",
+      "entry_price": "171.32",
       "entry_atr": "0",
       "ref_session": null,
       "ref_close": null,
@@ -269,7 +114,7 @@
     }
   },
   "realized_by_year": {
-    "2026": "-20931.286009035108185"
+    "2026": "-17708.077234899365800"
   },
   "llm_spend_by_month": {},
   "processed_activity_ids": [],
@@ -278,61 +123,6 @@
   "withdrawn_since_milestone": "0",
   "principal_flow_pending": false,
   "recent_trades": [
-    {
-      "symbol": "QBTS",
-      "entry_session": "2026-11-09",
-      "exit_session": "2026-11-10",
-      "qty": "1580.518903591",
-      "entry_price": "10.58",
-      "exit_price": "10.743138",
-      "fees": "0",
-      "pnl": "257.842692894028558",
-      "reason": "hold_period"
-    },
-    {
-      "symbol": "SITM",
-      "entry_session": "2026-11-09",
-      "exit_session": "2026-11-10",
-      "qty": "37.879858737",
-      "entry_price": "441.445416",
-      "exit_price": "456.77",
-      "fees": "0",
-      "pnl": "580.493077123290408",
-      "reason": "hold_period"
-    },
-    {
-      "symbol": "BH",
-      "entry_session": "2026-11-10",
-      "exit_session": "2026-11-11",
-      "qty": "48.406058497",
-      "entry_price": "373.69",
-      "exit_price": "337.97",
-      "fees": "0",
-      "pnl": "-1729.06440951284",
-      "reason": "hold_period"
-    },
-    {
-      "symbol": "BH.A",
-      "entry_session": "2026-11-10",
-      "exit_session": "2026-11-11",
-      "qty": "10",
-      "entry_price": "1780",
-      "exit_price": "1673.8",
-      "fees": "0",
-      "pnl": "-1062.0",
-      "reason": "hold_period"
-    },
-    {
-      "symbol": "CLSK",
-      "entry_session": "2026-11-10",
-      "exit_session": "2026-11-11",
-      "qty": "2670.293943871",
-      "entry_price": "6.774108",
-      "exit_price": "6.809239",
-      "fees": "0",
-      "pnl": "93.847480657346295",
-      "reason": "hold_period"
-    },
     {
       "symbol": "MOD",
       "entry_session": "2026-11-10",
@@ -496,6 +286,61 @@
       "exit_price": "79.852095",
       "fees": "0",
       "pnl": "-5077.867009266699815",
+      "reason": "hold_period"
+    },
+    {
+      "symbol": "AMD",
+      "entry_session": "2026-11-30",
+      "exit_session": "2026-12-01",
+      "qty": "36.650712475",
+      "entry_price": "430.189181",
+      "exit_price": "443.16",
+      "fees": "0",
+      "pnl": "475.389757734267025",
+      "reason": "hold_period"
+    },
+    {
+      "symbol": "AVGO",
+      "entry_session": "2026-11-30",
+      "exit_session": "2026-12-01",
+      "qty": "43.83057864",
+      "entry_price": "323.748635",
+      "exit_price": "333.562409",
+      "fees": "0",
+      "pnl": "430.14339306218736",
+      "reason": "hold_period"
+    },
+    {
+      "symbol": "CORZ",
+      "entry_session": "2026-11-30",
+      "exit_session": "2026-12-01",
+      "qty": "55.759127",
+      "entry_price": "11.98",
+      "exit_price": "12.828924",
+      "fees": "0",
+      "pnl": "47.335261129348",
+      "reason": "resize"
+    },
+    {
+      "symbol": "SNDK",
+      "entry_session": "2026-11-30",
+      "exit_session": "2026-12-01",
+      "qty": "176.638359847",
+      "entry_price": "89.26",
+      "exit_price": "88.56",
+      "fees": "0",
+      "pnl": "-123.64685189290",
+      "reason": "hold_period"
+    },
+    {
+      "symbol": "VICR",
+      "entry_session": "2026-11-30",
+      "exit_session": "2026-12-01",
+      "qty": "114.984976662",
+      "entry_price": "137.12",
+      "exit_price": "157.94",
+      "fees": "0",
+      "pnl": "2393.98721410284",
       "reason": "hold_period"
     }
   ],
