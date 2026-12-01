@@ -1,0 +1,72 @@
+{
+ "status": "read",
+ "note": "15 new, 0 failed",
+ "spent_usd": 0.0017856449999999998,
+ "by_symbol": {
+  "ASML": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "BMNR": {
+   "sentiment": 0.3,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "CDW": {
+   "sentiment": 0.2,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "CRM": {
+   "sentiment": 0.05,
+   "materiality": 0.125,
+   "items": 2.0
+  },
+  "FIG": {
+   "sentiment": 0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "FISV": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "HOOD": {
+   "sentiment": 0.4,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "MCD": {
+   "sentiment": 0.3,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "NKE": {
+   "sentiment": 0.4,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "NOW": {
+   "sentiment": 0.2,
+   "materiality": 0.25,
+   "items": 1.0
+  },
+  "QCOM": {
+   "sentiment": 0.2,
+   "materiality": 0.175,
+   "items": 2.0
+  },
+  "TRI": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "VFC": {
+   "sentiment": 0.3,
+   "materiality": 0.3,
+   "items": 1.0
+  }
+ }
+}

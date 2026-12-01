@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-01",
+ "version": "t15-learn-20261127",
+ "picks": [
+  "CHRW",
+  "MKC",
+  "DT",
+  "BMNR",
+  "BMRN"
+ ],
+ "sha256": "e1bea5b3d03a25f658edd9b0d1a5e60a6a8ece9a2c8ba8189b5888bf919ea889",
+ "locked_at": "2026-12-01T14:04:16.350341+00:00"
+}
