@@ -51,22 +51,22 @@
    "rule_due": true
   },
   "chased_jump": {
-   "count": 7,
+   "count": 8,
    "words": "it had jumped more than 5% the day before and gave some back",
    "examples": [
-    "2026-11-04 GLXY -16.13%",
     "2026-11-10 BH.A -6.67%",
     "2026-11-10 BH -6.20%",
     "2026-11-10 CLSK -0.60%",
-    "2026-11-12 AAOI -3.60%"
+    "2026-11-12 AAOI -3.60%",
+    "2026-11-30 SNDK -6.85%"
    ],
    "rule": "skip_jumps",
    "rule_due": true
   }
  },
  "claude": {
-  "read": 26,
-  "right": 15
+  "read": 30,
+  "right": 18
  },
  "reviewed_days": [
   "2026-10-30",
@@ -79,6 +79,7 @@
   "2026-11-10",
   "2026-11-11",
   "2026-11-12",
-  "2026-11-27"
+  "2026-11-27",
+  "2026-11-30"
  ]
 }

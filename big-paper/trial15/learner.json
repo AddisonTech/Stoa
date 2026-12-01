@@ -1,8 +1,8 @@
 {
- "version": "t15-learn-20261127",
- "sha256": "135d27d1c56f34b4523c2a78f28cef0e4cac7eb82994cb2b2f656d7d723e5e0b",
- "rows": 1658836,
- "trained_through": "2026-11-27",
+ "version": "t15-learn-20261130",
+ "sha256": "1f5792674f0a88a3b4fa68760c9816945a69fb2bfd4417406ad0e7c59812f005",
+ "rows": 1659563,
+ "trained_through": "2026-11-30",
  "features": [
   "sent",
   "surprise",
