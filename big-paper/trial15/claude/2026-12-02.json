@@ -1,0 +1,52 @@
+{
+ "status": "read",
+ "note": "10 new, 0 failed",
+ "spent_usd": 0.001301595,
+ "by_symbol": {
+  "AMN": {
+   "sentiment": 0.4,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "CRDO": {
+   "sentiment": 0.0,
+   "materiality": 0.7,
+   "items": 1.0
+  },
+  "CRWD": {
+   "sentiment": 0.5,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "CTRN": {
+   "sentiment": 0.15,
+   "materiality": 0.55,
+   "items": 2.0
+  },
+  "MRNA": {
+   "sentiment": 0.5,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "MU": {
+   "sentiment": 0.1,
+   "materiality": 0.5,
+   "items": 1.0
+  },
+  "ORCL": {
+   "sentiment": 0.4,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "OSCR": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "POWL": {
+   "sentiment": -0.3,
+   "materiality": 0.3,
+   "items": 1.0
+  }
+ }
+}
