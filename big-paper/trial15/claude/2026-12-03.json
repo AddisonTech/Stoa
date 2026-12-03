@@ -1,0 +1,77 @@
+{
+ "status": "read",
+ "note": "22 new, 0 failed",
+ "spent_usd": 0.0029310549999999993,
+ "by_symbol": {
+  "ADI": {
+   "sentiment": 0.0,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "ALAB": {
+   "sentiment": -0.25,
+   "materiality": 0.30000000000000004,
+   "items": 2.0
+  },
+  "AMAT": {
+   "sentiment": 0.05,
+   "materiality": 0.1,
+   "items": 2.0
+  },
+  "AMD": {
+   "sentiment": 0.0,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "GOOG": {
+   "sentiment": 0.20000000000000004,
+   "materiality": 0.3833333333333333,
+   "items": 3.0
+  },
+  "INTC": {
+   "sentiment": 0.3,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "KLAC": {
+   "sentiment": -0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "LRCX": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "MU": {
+   "sentiment": 0.25,
+   "materiality": 0.2,
+   "items": 2.0
+  },
+  "NXPI": {
+   "sentiment": -0.3,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "ORCL": {
+   "sentiment": 0.19999999999999998,
+   "materiality": 0.18333333333333335,
+   "items": 3.0
+  },
+  "QCOM": {
+   "sentiment": 0.1,
+   "materiality": 0.2,
+   "items": 2.0
+  },
+  "TSM": {
+   "sentiment": 0.4,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "TXN": {
+   "sentiment": 0.2,
+   "materiality": 0.2,
+   "items": 1.0
+  }
+ }
+}

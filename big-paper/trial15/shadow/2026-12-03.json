@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-03",
+ "version": "t15-learn-20261201",
+ "picks": [
+  "M",
+  "MDB",
+  "RIG",
+  "LRCX",
+  "STX"
+ ],
+ "sha256": "4eb2a1a09c18e68198ad5b3bbabdc55aec37f6aa54abfabfac9f2c4762d3ae96",
+ "locked_at": "2026-12-03T14:04:32.739282+00:00"
+}
