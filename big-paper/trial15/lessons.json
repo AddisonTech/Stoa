@@ -39,14 +39,14 @@
    "rule_due": false
   },
   "noise": {
-   "count": 8,
+   "count": 9,
    "words": "a normal day's wobble for a stock this jumpy",
    "examples": [
-    "2026-11-03 SNOW -2.59%",
     "2026-11-05 MU -0.21%",
     "2026-11-05 AAOI -3.68%",
     "2026-11-11 DELL -0.99%",
-    "2026-12-01 ASML -0.19%"
+    "2026-12-01 ASML -0.19%",
+    "2026-12-02 ORCL -0.93%"
    ],
    "rule": "skip_volatile",
    "rule_due": true
@@ -75,8 +75,8 @@
   }
  },
  "claude": {
-  "read": 32,
-  "right": 19
+  "read": 34,
+  "right": 20
  },
  "reviewed_days": [
   "2026-10-30",
@@ -91,6 +91,7 @@
   "2026-11-12",
   "2026-11-27",
   "2026-11-30",
-  "2026-12-01"
+  "2026-12-01",
+  "2026-12-02"
  ]
 }
