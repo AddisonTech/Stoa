@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-04",
+ "version": "t15-learn-20261202",
+ "picks": [
+  "MSTR",
+  "PCAR",
+  "CORZ",
+  "ILMN",
+  "MDB"
+ ],
+ "sha256": "3ec0a60219bb50fa1d9966bd6f4c4e98309b6c75c62de48ba367134741f46177",
+ "locked_at": "2026-12-04T14:03:45.069876+00:00"
+}

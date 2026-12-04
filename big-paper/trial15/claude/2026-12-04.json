@@ -1,0 +1,92 @@
+{
+ "status": "read",
+ "note": "23 new, 0 failed",
+ "spent_usd": 0.0023024850000000004,
+ "by_symbol": {
+  "CGON": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "CLF": {
+   "sentiment": 0.4,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "CPRT": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "CRCL": {
+   "sentiment": 0.4,
+   "materiality": 0.35,
+   "items": 1.0
+  },
+  "DNTH": {
+   "sentiment": 0.0,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "GLXY": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "HOOD": {
+   "sentiment": 0.0,
+   "materiality": 0.15000000000000002,
+   "items": 2.0
+  },
+  "LLY": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "M": {
+   "sentiment": -0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "MDB": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "META": {
+   "sentiment": 0.15,
+   "materiality": 0.25000000000000006,
+   "items": 4.0
+  },
+  "MRNA": {
+   "sentiment": -0.2,
+   "materiality": 0.25,
+   "items": 2.0
+  },
+  "PLTR": {
+   "sentiment": -0.1,
+   "materiality": 0.3,
+   "items": 2.0
+  },
+  "PRAX": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "SNAP": {
+   "sentiment": 0.4,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "SNOW": {
+   "sentiment": 0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "URBN": {
+   "sentiment": 0.2,
+   "materiality": 0.3,
+   "items": 1.0
+  }
+ }
+}
