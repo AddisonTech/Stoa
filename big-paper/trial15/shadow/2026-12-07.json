@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-07",
+ "version": "t15-learn-20261203",
+ "picks": [
+  "CRDO",
+  "Q",
+  "BMNR",
+  "DOCU",
+  "SNPS"
+ ],
+ "sha256": "d4c4bc93462cf46b50c9f816c7b1c6151d9fa7788803b1d3c1841a457f0823f3",
+ "locked_at": "2026-12-07T14:03:40.647777+00:00"
+}

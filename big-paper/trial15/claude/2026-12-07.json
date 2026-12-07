@@ -1,0 +1,97 @@
+{
+ "status": "read",
+ "note": "33 new, 0 failed",
+ "spent_usd": 0.0039077849999999996,
+ "by_symbol": {
+  "APP": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "AVGO": {
+   "sentiment": 0.0,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "BMNR": {
+   "sentiment": -0.2,
+   "materiality": 0.4,
+   "items": 2.0
+  },
+  "COIN": {
+   "sentiment": 0.014285714285714287,
+   "materiality": 0.20714285714285713,
+   "items": 7.0
+  },
+  "DELL": {
+   "sentiment": 0.15,
+   "materiality": 0.2,
+   "items": 2.0
+  },
+  "DKS": {
+   "sentiment": 0.2,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "GEV": {
+   "sentiment": -0.05,
+   "materiality": 0.30000000000000004,
+   "items": 2.0
+  },
+  "HOOD": {
+   "sentiment": 0.0,
+   "materiality": 0.22499999999999998,
+   "items": 2.0
+  },
+  "INTC": {
+   "sentiment": 0.2,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "KLAC": {
+   "sentiment": 0.5,
+   "materiality": 0.5,
+   "items": 1.0
+  },
+  "MSTR": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "MU": {
+   "sentiment": -0.1,
+   "materiality": 0.15000000000000002,
+   "items": 2.0
+  },
+  "NXPI": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "ORCL": {
+   "sentiment": -0.02500000000000001,
+   "materiality": 0.2,
+   "items": 4.0
+  },
+  "PATH": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "PLTR": {
+   "sentiment": 0.1,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "QCOM": {
+   "sentiment": 0.15,
+   "materiality": 0.25,
+   "items": 2.0
+  },
+  "VSXY": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  }
+ }
+}
