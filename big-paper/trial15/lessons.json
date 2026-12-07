@@ -1,13 +1,14 @@
 {
  "reasons": {
   "bad_news": {
-   "count": 4,
+   "count": 5,
    "words": "bad news about it came out after the buy",
    "examples": [
     "2026-10-30 MU -1.96%",
     "2026-10-30 CRM -0.80%",
     "2026-11-04 HUT -14.02%",
-    "2026-11-12 MSTR -0.87%"
+    "2026-11-12 MSTR -0.87%",
+    "2026-12-04 HOOD -2.56%"
    ],
    "rule": null,
    "rule_due": false
@@ -39,14 +40,14 @@
    "rule_due": false
   },
   "noise": {
-   "count": 12,
+   "count": 13,
    "words": "a normal day's wobble for a stock this jumpy",
    "examples": [
-    "2026-12-01 ASML -0.19%",
     "2026-12-02 ORCL -0.93%",
     "2026-12-03 AMD -5.46%",
     "2026-12-03 INTC -4.52%",
-    "2026-12-03 MU -4.55%"
+    "2026-12-03 MU -4.55%",
+    "2026-12-04 PLTR -0.21%"
    ],
    "rule": "skip_volatile",
    "rule_due": true
@@ -75,8 +76,8 @@
   }
  },
  "claude": {
-  "read": 37,
-  "right": 21
+  "read": 40,
+  "right": 23
  },
  "reviewed_days": [
   "2026-10-30",
@@ -93,6 +94,7 @@
   "2026-11-30",
   "2026-12-01",
   "2026-12-02",
-  "2026-12-03"
+  "2026-12-03",
+  "2026-12-04"
  ]
 }
