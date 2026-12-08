@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-08",
+ "version": "t15-learn-20261203",
+ "picks": [
+  "AAOI",
+  "CORZ",
+  "Q",
+  "SITM",
+  "CRDO"
+ ],
+ "sha256": "a43d7ad3ef7e5e0420012f48723705938508d07eea0ef467cc0075cab800fa4c",
+ "locked_at": "2026-12-08T14:04:49.512360+00:00"
+}

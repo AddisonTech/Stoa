@@ -1,0 +1,82 @@
+{
+ "status": "read",
+ "note": "23 new, 0 failed",
+ "spent_usd": 0.0024672849999999996,
+ "by_symbol": {
+  "AMAT": {
+   "sentiment": 0.05,
+   "materiality": 0.125,
+   "items": 2.0
+  },
+  "AMD": {
+   "sentiment": 0.4,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "CBRS": {
+   "sentiment": 0.5,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "CRWV": {
+   "sentiment": -0.2,
+   "materiality": 0.6,
+   "items": 2.0
+  },
+  "DELL": {
+   "sentiment": 0.15000000000000002,
+   "materiality": 0.25,
+   "items": 2.0
+  },
+  "GEV": {
+   "sentiment": 0.5,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "LRCX": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "MU": {
+   "sentiment": 0.0,
+   "materiality": 0.3,
+   "items": 2.0
+  },
+  "OKLO": {
+   "sentiment": 0.6,
+   "materiality": 0.5,
+   "items": 1.0
+  },
+  "ORCL": {
+   "sentiment": 0.049999999999999996,
+   "materiality": 0.125,
+   "items": 4.0
+  },
+  "QCOM": {
+   "sentiment": 0.3,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "SITM": {
+   "sentiment": 0.2,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "STX": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "TXN": {
+   "sentiment": 0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "WDC": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 2.0
+  }
+ }
+}
