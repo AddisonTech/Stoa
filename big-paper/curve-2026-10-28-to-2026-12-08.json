@@ -1,0 +1,102 @@
+[
+ {
+  "session": "2026-10-28",
+  "equity": 100000.0,
+  "spy_close": 772.31
+ },
+ {
+  "session": "2026-10-29",
+  "equity": 99787.19,
+  "spy_close": 769.36
+ },
+ {
+  "session": "2026-10-30",
+  "equity": 98402.29,
+  "spy_close": 755.72
+ },
+ {
+  "session": "2026-11-02",
+  "equity": 96056.12,
+  "spy_close": 752.1
+ },
+ {
+  "session": "2026-11-03",
+  "equity": 97078.51,
+  "spy_close": 754.35
+ },
+ {
+  "session": "2026-11-04",
+  "equity": 90753.98,
+  "spy_close": 766.81
+ },
+ {
+  "session": "2026-11-05",
+  "equity": 80085.95,
+  "spy_close": 733.0
+ },
+ {
+  "session": "2026-11-06",
+  "equity": 85315.83,
+  "spy_close": 735.29
+ },
+ {
+  "session": "2026-11-09",
+  "equity": 93180.06,
+  "spy_close": 752.69
+ },
+ {
+  "session": "2026-11-10",
+  "equity": 87538.92,
+  "spy_close": 749.92
+ },
+ {
+  "session": "2026-11-11",
+  "equity": 91777.91,
+  "spy_close": 759.81
+ },
+ {
+  "session": "2026-11-12",
+  "equity": 87889.44,
+  "spy_close": 757.12
+ },
+ {
+  "session": "2026-11-13",
+  "equity": 86522.03,
+  "spy_close": 754.37
+ },
+ {
+  "session": "2026-11-30",
+  "equity": 81103.71,
+  "spy_close": 732.92
+ },
+ {
+  "session": "2026-12-01",
+  "equity": 82839.83,
+  "spy_close": 739.05
+ },
+ {
+  "session": "2026-12-02",
+  "equity": 82987.2,
+  "spy_close": 738.86
+ },
+ {
+  "session": "2026-12-03",
+  "equity": 87754.2,
+  "spy_close": 739.18
+ },
+ {
+  "session": "2026-12-04",
+  "equity": 82631.08,
+  "spy_close": 728.08
+ },
+ {
+  "session": "2026-12-07",
+  "equity": 84317.69,
+  "spy_close": 721.14
+ },
+ {
+  "session": "2026-12-08",
+  "equity": 84818.71,
+  "spy_close": 724.36
+ }
+]
