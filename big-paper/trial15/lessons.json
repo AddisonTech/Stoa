@@ -40,14 +40,14 @@
    "rule_due": false
   },
   "noise": {
-   "count": 13,
+   "count": 14,
    "words": "a normal day's wobble for a stock this jumpy",
    "examples": [
-    "2026-12-02 ORCL -0.93%",
     "2026-12-03 AMD -5.46%",
     "2026-12-03 INTC -4.52%",
     "2026-12-03 MU -4.55%",
-    "2026-12-04 PLTR -0.21%"
+    "2026-12-04 PLTR -0.21%",
+    "2026-12-07 INTC -0.32%"
    ],
    "rule": "skip_volatile",
    "rule_due": true
@@ -76,8 +76,8 @@
   }
  },
  "claude": {
-  "read": 40,
-  "right": 23
+  "read": 44,
+  "right": 24
  },
  "reviewed_days": [
   "2026-10-30",
@@ -95,6 +95,7 @@
   "2026-12-01",
   "2026-12-02",
   "2026-12-03",
-  "2026-12-04"
+  "2026-12-04",
+  "2026-12-07"
  ]
 }
