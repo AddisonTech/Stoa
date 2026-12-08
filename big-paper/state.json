@@ -51,7 +51,8 @@
     "2026-12-02",
     "2026-12-03",
     "2026-12-04",
-    "2026-12-07"
+    "2026-12-07",
+    "2026-12-08"
   ],
   "swept_sessions": [
     "2026-10-29",
@@ -84,196 +85,8 @@
     "2026-12-08"
   ],
   "override_sessions": [],
-  "pending_plan": {
-    "plan_id": "487698e3e0",
-    "strategy": "trial15",
-    "mode": "paper",
-    "decided_session": "2026-12-07",
-    "execute_session": "2026-12-08",
-    "created_at": "2026-12-08T14:04:49.512360Z",
-    "orders": [
-      {
-        "symbol": "COIN",
-        "side": "sell",
-        "notional": null,
-        "qty": "173.234570542",
-        "ref_price": "98.5",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "hold_period",
-        "conviction": null,
-        "thesis": "held one session; not in the new top 5",
-        "client_order_id": "stoa-20261208-COIN-sell-487698e3e0",
-        "probability": null,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "INTC",
-        "side": "sell",
-        "notional": null,
-        "qty": "290.14116804",
-        "ref_price": "56.42",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "hold_period",
-        "conviction": null,
-        "thesis": "held one session; not in the new top 5",
-        "client_order_id": "stoa-20261208-INTC-sell-487698e3e0",
-        "probability": null,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "MSTR",
-        "side": "sell",
-        "notional": null,
-        "qty": "249.748303516",
-        "ref_price": "65.0434",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "hold_period",
-        "conviction": null,
-        "thesis": "held one session; not in the new top 5",
-        "client_order_id": "stoa-20261208-MSTR-sell-487698e3e0",
-        "probability": null,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "MU",
-        "side": "sell",
-        "notional": null,
-        "qty": "24.302007381",
-        "ref_price": "687.2241",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "hold_period",
-        "conviction": null,
-        "thesis": "held one session; not in the new top 5",
-        "client_order_id": "stoa-20261208-MU-sell-487698e3e0",
-        "probability": null,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "ORCL",
-        "side": "buy",
-        "notional": "170.86",
-        "qty": null,
-        "ref_price": "94.805",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "resize",
-        "conviction": null,
-        "thesis": "picked again; topped up to its weight. conviction 0.562, news tone -0.25, articles 4, surprise -0.9, filing tone +0.00, ripple +0.00, last day -2.8%",
-        "client_order_id": "stoa-20261208-ORCL-buy-487698e3e0",
-        "probability": 0.5619820883884562,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "CRDO",
-        "side": "buy",
-        "notional": "16526.26",
-        "qty": null,
-        "ref_price": "94.91",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "trial15_pick",
-        "conviction": null,
-        "thesis": "conviction 0.555, news tone +0.00, articles 0, surprise +0.0, filing tone +0.84, ripple +0.00, last day -7.1%",
-        "client_order_id": "stoa-20261208-CRDO-buy-487698e3e0",
-        "probability": 0.5554571796014915,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "AMD",
-        "side": "buy",
-        "notional": "16526.26",
-        "qty": null,
-        "ref_price": "435.75",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "trial15_pick",
-        "conviction": null,
-        "thesis": "conviction 0.542, news tone +0.91, articles 1, surprise +1.2, filing tone +0.00, ripple +0.00, last day -5.0%",
-        "client_order_id": "stoa-20261208-AMD-buy-487698e3e0",
-        "probability": 0.5417432122763711,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "GEV",
-        "side": "buy",
-        "notional": "16526.26",
-        "qty": null,
-        "ref_price": "731.21",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "trial15_pick",
-        "conviction": null,
-        "thesis": "conviction 0.538, news tone +0.90, articles 1, surprise +1.2, filing tone +0.00, ripple +0.00, last day -6.8%",
-        "client_order_id": "stoa-20261208-GEV-buy-487698e3e0",
-        "probability": 0.53816307421775,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "OKLO",
-        "side": "buy",
-        "notional": "16526.26",
-        "qty": null,
-        "ref_price": "18.55",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "trial15_pick",
-        "conviction": null,
-        "thesis": "conviction 0.537, news tone +0.91, articles 1, surprise +1.1, filing tone +0.00, ripple +0.00, last day -6.3%",
-        "client_order_id": "stoa-20261208-OKLO-buy-487698e3e0",
-        "probability": 0.5373341160229079,
-        "sector": null,
-        "max_weight": null
-      }
-    ],
-    "equity_at_decide": "84317.69",
-    "kill_switch": false,
-    "reserves": []
-  },
+  "pending_plan": null,
   "positions_meta": {
-    "MSTR": {
-      "entry_session": "2026-12-07",
-      "entry_price": "64.848008",
-      "entry_atr": "0",
-      "ref_session": null,
-      "ref_close": null,
-      "stop_price": null
-    },
-    "COIN": {
-      "entry_session": "2026-12-07",
-      "entry_price": "93.489885",
-      "entry_atr": "0",
-      "ref_session": null,
-      "ref_close": null,
-      "stop_price": null
-    },
-    "INTC": {
-      "entry_session": "2026-12-07",
-      "entry_price": "55.82",
-      "entry_atr": "0",
-      "ref_session": null,
-      "ref_close": null,
-      "stop_price": null
-    },
-    "MU": {
-      "entry_session": "2026-12-07",
-      "entry_price": "666.433836",
-      "entry_atr": "0",
-      "ref_session": null,
-      "ref_close": null,
-      "stop_price": null
-    },
     "ORCL": {
       "entry_session": "2026-12-07",
       "entry_price": "94.389154",
@@ -281,10 +94,42 @@
       "ref_session": null,
       "ref_close": null,
       "stop_price": null
+    },
+    "CRDO": {
+      "entry_session": "2026-12-08",
+      "entry_price": "91.5",
+      "entry_atr": "0",
+      "ref_session": null,
+      "ref_close": null,
+      "stop_price": null
+    },
+    "AMD": {
+      "entry_session": "2026-12-08",
+      "entry_price": "426.52979",
+      "entry_atr": "0",
+      "ref_session": null,
+      "ref_close": null,
+      "stop_price": null
+    },
+    "GEV": {
+      "entry_session": "2026-12-08",
+      "entry_price": "726.15",
+      "entry_atr": "0",
+      "ref_session": null,
+      "ref_close": null,
+      "stop_price": null
+    },
+    "OKLO": {
+      "entry_session": "2026-12-08",
+      "entry_price": "18.16003",
+      "entry_atr": "0",
+      "ref_session": null,
+      "ref_close": null,
+      "stop_price": null
     }
   },
   "realized_by_year": {
-    "2026": "-16680.896115688633984"
+    "2026": "-16006.327732816311298"
   },
   "llm_spend_by_month": {},
   "processed_activity_ids": [],
@@ -293,50 +138,6 @@
   "withdrawn_since_milestone": "0",
   "principal_flow_pending": false,
   "recent_trades": [
-    {
-      "symbol": "ASML",
-      "entry_session": "2026-12-01",
-      "exit_session": "2026-12-02",
-      "qty": "12.17172305",
-      "entry_price": "1306.003261",
-      "exit_price": "1302.010266",
-      "fees": "0",
-      "pnl": "-48.60162928003475",
-      "reason": "hold_period"
-    },
-    {
-      "symbol": "CDW",
-      "entry_session": "2026-12-01",
-      "exit_session": "2026-12-02",
-      "qty": "92.787240252",
-      "entry_price": "171.32",
-      "exit_price": "172.32",
-      "fees": "0",
-      "pnl": "92.78724025200",
-      "reason": "hold_period"
-    },
-    {
-      "symbol": "CORZ",
-      "entry_session": "2026-11-30",
-      "exit_session": "2026-12-02",
-      "qty": "1260.329353801",
-      "entry_price": "11.98",
-      "exit_price": "12.511336",
-      "fees": "0",
-      "pnl": "669.658357531208136",
-      "reason": "hold_period"
-    },
-    {
-      "symbol": "MSTR",
-      "entry_session": "2026-12-01",
-      "exit_session": "2026-12-02",
-      "qty": "185.142208245",
-      "entry_price": "85.86",
-      "exit_price": "84.284266",
-      "fees": "0",
-      "pnl": "-291.734872366726830",
-      "reason": "hold_period"
-    },
     {
       "symbol": "NOW",
       "entry_session": "2026-12-01",
@@ -511,6 +312,50 @@
       "exit_price": "178.536117",
       "fees": "0",
       "pnl": "-111.715841401695878",
+      "reason": "hold_period"
+    },
+    {
+      "symbol": "COIN",
+      "entry_session": "2026-12-07",
+      "exit_session": "2026-12-08",
+      "qty": "173.234570542",
+      "entry_price": "93.489885",
+      "exit_price": "97.23",
+      "fees": "0",
+      "pnl": "647.917215802692330",
+      "reason": "hold_period"
+    },
+    {
+      "symbol": "INTC",
+      "entry_session": "2026-12-07",
+      "exit_session": "2026-12-08",
+      "qty": "290.14116804",
+      "entry_price": "55.82",
+      "exit_price": "55.25",
+      "fees": "0",
+      "pnl": "-165.3804657828",
+      "reason": "hold_period"
+    },
+    {
+      "symbol": "MSTR",
+      "entry_session": "2026-12-07",
+      "exit_session": "2026-12-08",
+      "qty": "249.748303516",
+      "entry_price": "64.848008",
+      "exit_price": "64.58",
+      "fees": "0",
+      "pnl": "-66.934543328716128",
+      "reason": "hold_period"
+    },
+    {
+      "symbol": "MU",
+      "entry_session": "2026-12-07",
+      "exit_session": "2026-12-08",
+      "qty": "24.302007381",
+      "entry_price": "666.433836",
+      "exit_price": "677.09",
+      "fees": "0",
+      "pnl": "258.966176181146484",
       "reason": "hold_period"
     }
   ],
