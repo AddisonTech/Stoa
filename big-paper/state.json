@@ -53,7 +53,8 @@
     "2026-12-03",
     "2026-12-04",
     "2026-12-07",
-    "2026-12-08"
+    "2026-12-08",
+    "2026-12-09"
   ],
   "swept_sessions": [
     "2026-10-29",
@@ -87,116 +88,8 @@
     "2026-12-09"
   ],
   "override_sessions": [],
-  "pending_plan": {
-    "plan_id": "31537442cd",
-    "strategy": "trial15",
-    "mode": "paper",
-    "decided_session": "2026-12-08",
-    "execute_session": "2026-12-09",
-    "created_at": "2026-12-09T14:04:45.932078Z",
-    "orders": [
-      {
-        "symbol": "CRWV",
-        "side": "buy",
-        "notional": "19600.00",
-        "qty": null,
-        "ref_price": "44.86",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "trial15_pick",
-        "conviction": null,
-        "thesis": "conviction 0.548, news tone +0.21, articles 3, surprise +0.3, filing tone +0.00, ripple +0.06, last day -0.8%",
-        "client_order_id": "stoa-20261209-CRWV-buy-31537442cd",
-        "probability": 0.5477603807760332,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "MU",
-        "side": "buy",
-        "notional": "19600.00",
-        "qty": null,
-        "ref_price": "670.15",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "trial15_pick",
-        "conviction": null,
-        "thesis": "conviction 0.540, news tone +0.13, articles 3, surprise +0.2, filing tone +0.00, ripple +0.00, last day -1.9%",
-        "client_order_id": "stoa-20261209-MU-buy-31537442cd",
-        "probability": 0.5402148180256792,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "MSTR",
-        "side": "buy",
-        "notional": "19600.00",
-        "qty": null,
-        "ref_price": "67.86",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "trial15_pick",
-        "conviction": null,
-        "thesis": "conviction 0.538, news tone +0.00, articles 0, surprise +0.0, filing tone +0.00, ripple +0.41, last day -1.0%",
-        "client_order_id": "stoa-20261209-MSTR-buy-31537442cd",
-        "probability": 0.5382440396098306,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "AMD",
-        "side": "buy",
-        "notional": "19600.00",
-        "qty": null,
-        "ref_price": "419.09",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "trial15_pick",
-        "conviction": null,
-        "thesis": "conviction 0.536, news tone -0.05, articles 1, surprise -0.7, filing tone +0.00, ripple +0.00, last day -2.3%",
-        "client_order_id": "stoa-20261209-AMD-buy-31537442cd",
-        "probability": 0.5360560448601772,
-        "sector": null,
-        "max_weight": null
-      },
-      {
-        "symbol": "ALAB",
-        "side": "buy",
-        "notional": "19600.00",
-        "qty": null,
-        "ref_price": "181.32",
-        "entry_atr": null,
-        "stop_price": null,
-        "reason": "trial15_pick",
-        "conviction": null,
-        "thesis": "conviction 0.534, news tone +0.12, articles 1, surprise -0.4, filing tone +0.00, ripple +0.00, last day -2.9%",
-        "client_order_id": "stoa-20261209-ALAB-buy-31537442cd",
-        "probability": 0.5340778397109361,
-        "sector": null,
-        "max_weight": null
-      }
-    ],
-    "equity_at_decide": "100000",
-    "kill_switch": false,
-    "reserves": []
-  },
+  "pending_plan": null,
   "positions_meta": {
-    "ORCL": {
-      "entry_session": "2026-12-07",
-      "entry_price": "94.389154",
-      "entry_atr": "0",
-      "ref_session": null,
-      "ref_close": null,
-      "stop_price": null
-    },
-    "CRDO": {
-      "entry_session": "2026-12-08",
-      "entry_price": "91.5",
-      "entry_atr": "0",
-      "ref_session": null,
-      "ref_close": null,
-      "stop_price": null
-    },
     "AMD": {
       "entry_session": "2026-12-08",
       "entry_price": "426.52979",
@@ -205,17 +98,33 @@
       "ref_close": null,
       "stop_price": null
     },
-    "GEV": {
-      "entry_session": "2026-12-08",
-      "entry_price": "726.15",
+    "CRWV": {
+      "entry_session": "2026-12-09",
+      "entry_price": "46.336479",
       "entry_atr": "0",
       "ref_session": null,
       "ref_close": null,
       "stop_price": null
     },
-    "OKLO": {
-      "entry_session": "2026-12-08",
-      "entry_price": "18.16003",
+    "MU": {
+      "entry_session": "2026-12-09",
+      "entry_price": "706.603349",
+      "entry_atr": "0",
+      "ref_session": null,
+      "ref_close": null,
+      "stop_price": null
+    },
+    "MSTR": {
+      "entry_session": "2026-12-09",
+      "entry_price": "69.026422",
+      "entry_atr": "0",
+      "ref_session": null,
+      "ref_close": null,
+      "stop_price": null
+    },
+    "ALAB": {
+      "entry_session": "2026-12-09",
+      "entry_price": "185.36",
       "entry_atr": "0",
       "ref_session": null,
       "ref_close": null,
