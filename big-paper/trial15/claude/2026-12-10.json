@@ -1,0 +1,77 @@
+{
+ "status": "read",
+ "note": "21 new, 0 failed",
+ "spent_usd": 0.0020778249999999997,
+ "by_symbol": {
+  "AAOI": {
+   "sentiment": 0.3,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "CRM": {
+   "sentiment": 0.25,
+   "materiality": 0.30000000000000004,
+   "items": 2.0
+  },
+  "CRWD": {
+   "sentiment": 0.15000000000000002,
+   "materiality": 0.3,
+   "items": 2.0
+  },
+  "DNTH": {
+   "sentiment": -0.3,
+   "materiality": 0.5,
+   "items": 1.0
+  },
+  "FN": {
+   "sentiment": 0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "HUT": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "MARA": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "MRNA": {
+   "sentiment": 0.15,
+   "materiality": 0.25,
+   "items": 2.0
+  },
+  "NET": {
+   "sentiment": 0.1,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "NOW": {
+   "sentiment": 0.25,
+   "materiality": 0.25,
+   "items": 2.0
+  },
+  "NTRA": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "PATH": {
+   "sentiment": -0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "RIVN": {
+   "sentiment": 0.3,
+   "materiality": 0.3666666666666667,
+   "items": 3.0
+  },
+  "SAIL": {
+   "sentiment": 0.07500000000000001,
+   "materiality": 0.1,
+   "items": 2.0
+  }
+ }
+}
