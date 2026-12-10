@@ -1,27 +1,27 @@
 {
  "reasons": {
   "bad_news": {
-   "count": 5,
+   "count": 6,
    "words": "bad news about it came out after the buy",
    "examples": [
-    "2026-10-30 MU -1.96%",
     "2026-10-30 CRM -0.80%",
     "2026-11-04 HUT -14.02%",
     "2026-11-12 MSTR -0.87%",
-    "2026-12-04 HOOD -2.56%"
+    "2026-12-04 HOOD -2.56%",
+    "2026-12-09 CRWV -0.97%"
    ],
    "rule": null,
    "rule_due": false
   },
   "no_news": {
-   "count": 5,
+   "count": 6,
    "words": "there was no news behind it that day",
    "examples": [
-    "2026-10-30 CRWV -5.34%",
     "2026-11-11 IREN -7.49%",
     "2026-11-11 AAOI -0.68%",
     "2026-11-12 BLDR -3.13%",
-    "2026-12-01 MSTR -1.37%"
+    "2026-12-01 MSTR -1.37%",
+    "2026-12-09 MSTR -1.74%"
    ],
    "rule": "need_news",
    "rule_due": true
@@ -76,8 +76,8 @@
   }
  },
  "claude": {
-  "read": 48,
-  "right": 27
+  "read": 51,
+  "right": 29
  },
  "reviewed_days": [
   "2026-10-30",
@@ -97,6 +97,7 @@
   "2026-12-03",
   "2026-12-04",
   "2026-12-07",
-  "2026-12-08"
+  "2026-12-08",
+  "2026-12-09"
  ]
 }
