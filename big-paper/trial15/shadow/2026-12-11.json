@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-11",
+ "version": "t15-learn-20261203",
+ "picks": [
+  "MRVL",
+  "FSLR",
+  "AMAT",
+  "DELL",
+  "CRWV"
+ ],
+ "sha256": "d324bef9b60ebcd18bf5cbd559f58605407ed6284ded0dde9d7c7bd5308ebc20",
+ "locked_at": "2026-12-11T14:03:34.642229+00:00"
+}

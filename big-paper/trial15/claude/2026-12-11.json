@@ -1,0 +1,87 @@
+{
+ "status": "read",
+ "note": "20 new, 0 failed",
+ "spent_usd": 0.001946695,
+ "by_symbol": {
+  "ADI": {
+   "sentiment": 0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "ALAB": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "AMAT": {
+   "sentiment": 0.1,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "BE": {
+   "sentiment": 0.1,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "CRWD": {
+   "sentiment": 0.0,
+   "materiality": 0.15000000000000002,
+   "items": 2.0
+  },
+  "CRWV": {
+   "sentiment": 0.1,
+   "materiality": 0.30000000000000004,
+   "items": 2.0
+  },
+  "DELL": {
+   "sentiment": -0.3,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "FLEX": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "LRCX": {
+   "sentiment": 0.3,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "MCHP": {
+   "sentiment": 0.15,
+   "materiality": 0.22499999999999998,
+   "items": 2.0
+  },
+  "MRVL": {
+   "sentiment": 0.2,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "MU": {
+   "sentiment": 0.4,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "OKTA": {
+   "sentiment": 0.1,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "ONTO": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "SNDK": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 2.0
+  },
+  "WULF": {
+   "sentiment": -0.6,
+   "materiality": 0.6,
+   "items": 1.0
+  }
+ }
+}
