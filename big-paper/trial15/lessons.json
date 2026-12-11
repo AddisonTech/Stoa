@@ -40,27 +40,27 @@
    "rule_due": false
   },
   "noise": {
-   "count": 15,
+   "count": 17,
    "words": "a normal day's wobble for a stock this jumpy",
    "examples": [
-    "2026-12-03 INTC -4.52%",
-    "2026-12-03 MU -4.55%",
     "2026-12-04 PLTR -0.21%",
     "2026-12-07 INTC -0.32%",
-    "2026-12-08 AMD -0.79%"
+    "2026-12-08 AMD -0.79%",
+    "2026-12-10 NET -3.88%",
+    "2026-12-10 CRM -1.51%"
    ],
    "rule": "skip_volatile",
    "rule_due": true
   },
   "chased_jump": {
-   "count": 9,
+   "count": 10,
    "words": "it had jumped more than 5% the day before and gave some back",
    "examples": [
-    "2026-11-10 BH -6.20%",
     "2026-11-10 CLSK -0.60%",
     "2026-11-12 AAOI -3.60%",
     "2026-11-30 SNDK -6.85%",
-    "2026-12-01 CORZ -2.57%"
+    "2026-12-01 CORZ -2.57%",
+    "2026-12-10 MARA -7.27%"
    ],
    "rule": "skip_jumps",
    "rule_due": true
@@ -76,8 +76,8 @@
   }
  },
  "claude": {
-  "read": 51,
-  "right": 29
+  "read": 54,
+  "right": 30
  },
  "reviewed_days": [
   "2026-10-30",
@@ -98,6 +98,7 @@
   "2026-12-04",
   "2026-12-07",
   "2026-12-08",
-  "2026-12-09"
+  "2026-12-09",
+  "2026-12-10"
  ]
 }
