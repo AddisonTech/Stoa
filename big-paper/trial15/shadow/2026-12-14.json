@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-14",
+ "version": "t15-learn-20261203",
+ "picks": [
+  "RH",
+  "COGT",
+  "SAIL",
+  "DELL",
+  "DDOG"
+ ],
+ "sha256": "0555015817336ecebefb4b8bd6db2bcfc6e792d90866cd263d989d7b1b220037",
+ "locked_at": "2026-12-14T14:03:48.987646+00:00"
+}

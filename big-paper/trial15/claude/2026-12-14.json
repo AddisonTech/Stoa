@@ -1,0 +1,97 @@
+{
+ "status": "read",
+ "note": "26 new, 0 failed",
+ "spent_usd": 0.002796875,
+ "by_symbol": {
+  "APLD": {
+   "sentiment": 0.25,
+   "materiality": 0.325,
+   "items": 2.0
+  },
+  "CRWD": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "CRWV": {
+   "sentiment": 0.03333333333333333,
+   "materiality": 0.18333333333333335,
+   "items": 3.0
+  },
+  "CVX": {
+   "sentiment": 0.0,
+   "materiality": 0.25,
+   "items": 1.0
+  },
+  "DDOG": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "DELL": {
+   "sentiment": -0.2,
+   "materiality": 0.325,
+   "items": 2.0
+  },
+  "GEV": {
+   "sentiment": 0.3333333333333333,
+   "materiality": 0.26666666666666666,
+   "items": 3.0
+  },
+  "HUT": {
+   "sentiment": 0.2,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "MRNA": {
+   "sentiment": 0.1,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "NBIS": {
+   "sentiment": -0.1,
+   "materiality": 0.45,
+   "items": 2.0
+  },
+  "NOW": {
+   "sentiment": -0.25,
+   "materiality": 0.35,
+   "items": 2.0
+  },
+  "OKTA": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "RBRK": {
+   "sentiment": 0.1,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "RIOT": {
+   "sentiment": 0.2,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "SMCI": {
+   "sentiment": 0.3,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "SNDK": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "WULF": {
+   "sentiment": 0.2,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "ZS": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  }
+ }
+}
