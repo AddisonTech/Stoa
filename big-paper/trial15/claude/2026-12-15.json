@@ -1,0 +1,72 @@
+{
+ "status": "read",
+ "note": "21 new, 0 failed",
+ "spent_usd": 0.002182725,
+ "by_symbol": {
+  "AMAT": {
+   "sentiment": 0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "AMD": {
+   "sentiment": 0.03333333333333333,
+   "materiality": 0.11666666666666665,
+   "items": 3.0
+  },
+  "ASML": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "BMY": {
+   "sentiment": -0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "CRDO": {
+   "sentiment": 0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "GOOG": {
+   "sentiment": 0.30000000000000004,
+   "materiality": 0.35000000000000003,
+   "items": 4.0
+  },
+  "INTC": {
+   "sentiment": 0.2,
+   "materiality": 0.25,
+   "items": 2.0
+  },
+  "LRCX": {
+   "sentiment": 0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "NXPI": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "PANW": {
+   "sentiment": 0.0,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "QCOM": {
+   "sentiment": 0.1,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "TXN": {
+   "sentiment": 0.15000000000000002,
+   "materiality": 0.15000000000000002,
+   "items": 2.0
+  },
+  "WULF": {
+   "sentiment": 0.2,
+   "materiality": 0.55,
+   "items": 2.0
+  }
+ }
+}
