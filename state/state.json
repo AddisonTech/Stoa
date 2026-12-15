@@ -13,9 +13,9 @@
     "equity": "100",
     "benchmark_close": "759.97"
   },
-  "last_close_session": "2026-12-14",
+  "last_close_session": "2026-12-15",
   "last_close_equity": "82.14",
-  "last_benchmark_close": "697.43",
+  "last_benchmark_close": "688.57",
   "decided_sessions": [
     "2026-10-23",
     "2026-10-26",
@@ -52,7 +52,8 @@
     "2026-12-09",
     "2026-12-10",
     "2026-12-11",
-    "2026-12-14"
+    "2026-12-14",
+    "2026-12-15"
   ],
   "executed_sessions": [
     "2026-10-26",
@@ -384,7 +385,7 @@
         "flow": "0",
         "strategy": "",
         "reference_closes": {
-          "MTUM": "72.36780400205233453052847614"
+          "MTUM": "72.08194603080074528052638862"
         }
       },
       {
@@ -397,7 +398,7 @@
         "flow": "0",
         "strategy": "agents",
         "reference_closes": {
-          "MTUM": "73.64539763981528989225243714"
+          "MTUM": "73.35449308285599422985611688"
         }
       },
       {
@@ -410,7 +411,7 @@
         "flow": "0",
         "strategy": "agents",
         "reference_closes": {
-          "MTUM": "74.88798871216008209338122114"
+          "MTUM": "74.59217583211520896139598958"
         }
       },
       {
@@ -423,7 +424,7 @@
         "flow": "0",
         "strategy": "agents",
         "reference_closes": {
-          "MTUM": "75.88056146008942314740159789"
+          "MTUM": "75.58082784711703642300832250"
         }
       },
       {
@@ -436,7 +437,7 @@
         "flow": "0",
         "strategy": "agents",
         "reference_closes": {
-          "MTUM": "74.59046690610569522832221652"
+          "MTUM": "74.29582925834891811018221724"
         }
       },
       {
@@ -449,7 +450,7 @@
         "flow": "0",
         "strategy": "agents",
         "reference_closes": {
-          "MTUM": "71.03020596642967089349849740"
+          "MTUM": "70.74963160252372338641405081"
         }
       },
       {
@@ -462,7 +463,7 @@
         "flow": "0",
         "strategy": "agents",
         "reference_closes": {
-          "MTUM": "68.79004177966722861540716851"
+          "MTUM": "68.51831622357753344786329440"
         }
       },
       {
@@ -475,7 +476,7 @@
         "flow": "0",
         "strategy": "agents",
         "reference_closes": {
-          "MTUM": "69.58760023455251777468298761"
+          "MTUM": "69.31272426585859883893214629"
         }
       },
       {
@@ -488,7 +489,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "68.22000000000000000000000000"
+          "MTUM": "67.95052614947069047242850371"
         }
       },
       {
@@ -501,7 +502,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "62.6"
+          "MTUM": "62.35272554905988307789540211"
         }
       },
       {
@@ -514,7 +515,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "63.76"
+          "MTUM": "63.50814346658239848317269711"
         }
       },
       {
@@ -527,7 +528,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "66.87"
+          "MTUM": "66.60585874545741823352820351"
         }
       },
       {
@@ -540,7 +541,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "66.73"
+          "MTUM": "66.46641175541159740875335756"
         }
       },
       {
@@ -553,7 +554,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "69.26"
+          "MTUM": "68.98641807552535945647021646"
         }
       },
       {
@@ -566,7 +567,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "69.36"
+          "MTUM": "69.08602306841523147416653500"
         }
       },
       {
@@ -579,7 +580,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "67.98"
+          "MTUM": "67.71147416653499762995733923"
         }
       },
       {
@@ -592,7 +593,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "65.71"
+          "MTUM": "65.45044082793490282825090851"
         }
       },
       {
@@ -605,7 +606,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "65.3"
+          "MTUM": "65.04206035708642755569600253"
         }
       },
       {
@@ -618,7 +619,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "65.205"
+          "MTUM": "64.94743561384104913888449992"
         }
       },
       {
@@ -631,7 +632,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "63.9"
+          "MTUM": "63.64759045662821930794754305"
         }
       },
       {
@@ -644,7 +645,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "60.27"
+          "MTUM": "60.03192921472586506557118028"
         }
       },
       {
@@ -657,7 +658,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "63.94"
+          "MTUM": "63.68743245378416811502607047"
         }
       },
       {
@@ -670,7 +671,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "61.89"
+          "MTUM": "61.64553009954179175225154053"
         }
       },
       {
@@ -683,7 +684,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "61.51"
+          "MTUM": "61.26703112656027808500553010"
         }
       },
       {
@@ -696,7 +697,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "63.38"
+          "MTUM": "63.12964449360088481592668668"
         }
       },
       {
@@ -709,7 +710,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "65.06"
+          "MTUM": "64.80300837415073471322483804"
         }
       },
       {
@@ -722,7 +723,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "66.3"
+          "MTUM": "66.03811028598514773265918786"
         }
       },
       {
@@ -735,7 +736,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "66.35"
+          "MTUM": "66.08791278243008374150734713"
         }
       },
       {
@@ -748,7 +749,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "67.9"
+          "MTUM": "67.63179017222310001580028440"
         }
       },
       {
@@ -761,7 +762,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "67.13"
+          "MTUM": "66.86483172697108547953863169"
         }
       },
       {
@@ -774,7 +775,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "65.56"
+          "MTUM": "65.30103333860009480170643071"
         }
       },
       {
@@ -787,7 +788,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "65.92"
+          "MTUM": "65.65961131300363406541317743"
         }
       },
       {
@@ -800,7 +801,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "66.42"
+          "MTUM": "66.15763627745299415389477010"
         }
       },
       {
@@ -813,7 +814,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "64.08"
+          "MTUM": "63.82687944382998893980091641"
         }
       },
       {
@@ -826,7 +827,7 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "63.92"
+          "MTUM": "63.66751145520619371148680676"
         }
       },
       {
@@ -839,7 +840,20 @@
         "flow": "0",
         "strategy": "mirror_trial15",
         "reference_closes": {
-          "MTUM": "63.29"
+          "MTUM": "63.04000000000000000000000000"
+        }
+      },
+      {
+        "session": "2026-12-15",
+        "mode": "paper",
+        "broker_equity": "82.14",
+        "adjusted_equity": "80.609712876501773179",
+        "benchmark_close": "688.57",
+        "trades_closed": 0,
+        "flow": "0",
+        "strategy": "mirror_trial15",
+        "reference_closes": {
+          "MTUM": "62.58"
         }
       }
     ],
@@ -860,7 +874,7 @@
   "stop_outs": [],
   "holdings_at_close": {},
   "last_reference_closes": {
-    "MTUM": "63.29"
+    "MTUM": "62.58"
   },
   "cap_raises": [],
   "cap_asks": [],
