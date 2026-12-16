@@ -1,0 +1,97 @@
+{
+ "status": "read",
+ "note": "33 new, 0 failed",
+ "spent_usd": 0.004050985,
+ "by_symbol": {
+  "AAOI": {
+   "sentiment": 0.0,
+   "materiality": 0.15000000000000002,
+   "items": 2.0
+  },
+  "ASX": {
+   "sentiment": 0.05,
+   "materiality": 0.4,
+   "items": 2.0
+  },
+  "BMY": {
+   "sentiment": -0.4,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "CRCL": {
+   "sentiment": 0.25,
+   "materiality": 0.4,
+   "items": 2.0
+  },
+  "CRM": {
+   "sentiment": -0.4,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "DELL": {
+   "sentiment": 0.3666666666666667,
+   "materiality": 0.31666666666666665,
+   "items": 3.0
+  },
+  "GOOG": {
+   "sentiment": 0.3333333333333333,
+   "materiality": 0.31666666666666665,
+   "items": 3.0
+  },
+  "HOOD": {
+   "sentiment": 0.03333333333333333,
+   "materiality": 0.15,
+   "items": 3.0
+  },
+  "IBM": {
+   "sentiment": 0.1,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "INTC": {
+   "sentiment": -0.25,
+   "materiality": 0.35,
+   "items": 2.0
+  },
+  "LRCX": {
+   "sentiment": 0.2,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "MRNA": {
+   "sentiment": 0.0,
+   "materiality": 0.25,
+   "items": 2.0
+  },
+  "QCOM": {
+   "sentiment": 0.3,
+   "materiality": 0.375,
+   "items": 2.0
+  },
+  "TSM": {
+   "sentiment": 0.6,
+   "materiality": 0.7,
+   "items": 1.0
+  },
+  "TTWO": {
+   "sentiment": 0.25,
+   "materiality": 0.225,
+   "items": 2.0
+  },
+  "TXN": {
+   "sentiment": 0.05,
+   "materiality": 0.15000000000000002,
+   "items": 2.0
+  },
+  "UMC": {
+   "sentiment": 0.4,
+   "materiality": 0.35,
+   "items": 1.0
+  },
+  "UNH": {
+   "sentiment": 0.25,
+   "materiality": 0.6499999999999999,
+   "items": 2.0
+  }
+ }
+}

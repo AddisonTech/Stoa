@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-16",
+ "version": "t15-learn-20261203",
+ "picks": [
+  "CPB",
+  "KHC",
+  "ELF",
+  "RH",
+  "ASX"
+ ],
+ "sha256": "c505ed6ec1decdf66c0a23d843213d171cc4b92cca8becbce02c25458d7d80d9",
+ "locked_at": "2026-12-16T14:03:21.435307+00:00"
+}
