@@ -1,0 +1,62 @@
+{
+ "status": "read",
+ "note": "12 new, 0 failed",
+ "spent_usd": 0.0016243549999999999,
+ "by_symbol": {
+  "AU": {
+   "sentiment": 0.1,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "COIN": {
+   "sentiment": 0.2,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "CRM": {
+   "sentiment": 0.3,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "GRAL": {
+   "sentiment": -0.4,
+   "materiality": 0.5,
+   "items": 1.0
+  },
+  "MP": {
+   "sentiment": -0.3,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "PAAS": {
+   "sentiment": -0.1,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "PRAX": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "QBTS": {
+   "sentiment": 0.5,
+   "materiality": 0.42500000000000004,
+   "items": 2.0
+  },
+  "QLYS": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "U": {
+   "sentiment": -0.1,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "WULF": {
+   "sentiment": 0.5,
+   "materiality": 0.5,
+   "items": 1.0
+  }
+ }
+}
