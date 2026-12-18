@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "high_water_mark": "114178.04",
+  "high_water_mark": "116524.3",
   "kill_switch": {
     "active": false,
     "tripped_session": null,
@@ -9,9 +9,9 @@
   "principal_withdrawn": false,
   "milestone_alerted": false,
   "inception": null,
-  "last_close_session": "2026-12-17",
-  "last_close_equity": "114178.04",
-  "last_benchmark_close": "719.14",
+  "last_close_session": "2026-12-18",
+  "last_close_equity": "116524.3",
+  "last_benchmark_close": "727.39",
   "decided_sessions": [
     "2026-10-28",
     "2026-10-29",
@@ -39,7 +39,8 @@
     "2026-12-14",
     "2026-12-15",
     "2026-12-16",
-    "2026-12-17"
+    "2026-12-17",
+    "2026-12-18"
   ],
   "executed_sessions": [
     "2026-10-29",
