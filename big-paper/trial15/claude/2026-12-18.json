@@ -1,0 +1,57 @@
+{
+ "status": "read",
+ "note": "12 new, 0 failed",
+ "spent_usd": 0.0014294550000000003,
+ "by_symbol": {
+  "CMG": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "DOCU": {
+   "sentiment": -0.1,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "FCEL": {
+   "sentiment": 0.0,
+   "materiality": 0.6,
+   "items": 1.0
+  },
+  "GRAL": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "JBS": {
+   "sentiment": 0.04999999999999999,
+   "materiality": 0.42500000000000004,
+   "items": 2.0
+  },
+  "LEN": {
+   "sentiment": 0.0,
+   "materiality": 0.15000000000000002,
+   "items": 2.0
+  },
+  "SHOP": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "TWLO": {
+   "sentiment": 0.1,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "VSAT": {
+   "sentiment": 0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "WSO": {
+   "sentiment": -0.1,
+   "materiality": 0.2,
+   "items": 1.0
+  }
+ }
+}

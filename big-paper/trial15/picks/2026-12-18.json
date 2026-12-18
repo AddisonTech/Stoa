@@ -1,0 +1,121 @@
+{
+ "session": "2026-12-18",
+ "model": "t9-frozen",
+ "picks": [
+  {
+   "rank": 1,
+   "symbol": "AAOI",
+   "conviction": 0.5057845925267537,
+   "detail": "conviction 0.506, news tone +0.00, articles 0, surprise +0.0, filing tone +0.00, ripple +0.46, last day +12.0%",
+   "saw": {
+    "symbol": "AAOI",
+    "conviction": 0.5057845925267537,
+    "p": 0.46924242424242424,
+    "adv": 406241035.6755,
+    "sent": 0.0,
+    "n": 0.0,
+    "surprise": 0.0,
+    "filing_tone": 0.0,
+    "ripple": 0.45637015442526535,
+    "ret_1": 0.1200000000000001,
+    "ret_5": 0.08067324434126522,
+    "vol_20": 0.08065192943473745,
+    "log_adv": 19.822457225335224,
+    "coverage": 0.0,
+    "first_break": 0.0
+   }
+  },
+  {
+   "rank": 2,
+   "symbol": "CMG",
+   "conviction": 0.49747668871370687,
+   "detail": "conviction 0.497, news tone +0.06, articles 1, surprise -0.1, filing tone +0.00, ripple +0.00, last day -2.5%",
+   "saw": {
+    "symbol": "CMG",
+    "conviction": 0.49747668871370687,
+    "p": 0.46924242424242424,
+    "adv": 610087161.0845001,
+    "sent": 0.06455451250076294,
+    "n": 1.0,
+    "surprise": -0.11626318901685855,
+    "filing_tone": 0.0,
+    "ripple": 0.0,
+    "ret_1": -0.024534686971235176,
+    "ret_5": -0.12208121827411156,
+    "vol_20": 0.028339227985496308,
+    "log_adv": 20.229112391948025,
+    "coverage": 0.8544153281560676,
+    "first_break": 1.0
+   }
+  },
+  {
+   "rank": 3,
+   "symbol": "RH",
+   "conviction": 0.4962165147895778,
+   "detail": "conviction 0.496, news tone +0.00, articles 0, surprise +0.0, filing tone -0.70, ripple +0.00, last day +1.5%",
+   "saw": {
+    "symbol": "RH",
+    "conviction": 0.4962165147895778,
+    "p": 0.46924242424242424,
+    "adv": 152149773.07249993,
+    "sent": 0.0,
+    "n": 0.0,
+    "surprise": 0.0,
+    "filing_tone": -0.6981097459793091,
+    "ripple": 0.0,
+    "ret_1": 0.015251652262328497,
+    "ret_5": -0.28070596710289364,
+    "vol_20": 0.06298027431290751,
+    "log_adv": 18.84037594283391,
+    "coverage": 0.0,
+    "first_break": 0.0
+   }
+  },
+  {
+   "rank": 4,
+   "symbol": "MSTR",
+   "conviction": 0.4955594037118839,
+   "detail": "conviction 0.496, news tone +0.00, articles 0, surprise +0.0, filing tone +0.00, ripple +0.46, last day +9.6%",
+   "saw": {
+    "symbol": "MSTR",
+    "conviction": 0.4955594037118839,
+    "p": 0.46924242424242424,
+    "adv": 2570905945.564,
+    "sent": 0.0,
+    "n": 0.0,
+    "surprise": 0.0,
+    "filing_tone": 0.0,
+    "ripple": 0.4626842463233819,
+    "ret_1": 0.09640126794704451,
+    "ret_5": -0.08596300326441786,
+    "vol_20": 0.06943557185979708,
+    "log_adv": 21.66752418173875,
+    "coverage": 0.0,
+    "first_break": 0.0
+   }
+  },
+  {
+   "rank": 5,
+   "symbol": "SAIL",
+   "conviction": 0.4949488481004369,
+   "detail": "conviction 0.495, news tone +0.00, articles 0, surprise +0.0, filing tone +0.00, ripple +0.90, last day +7.6%",
+   "saw": {
+    "symbol": "SAIL",
+    "conviction": 0.4949488481004369,
+    "p": 0.46924242424242424,
+    "adv": 204807242.362,
+    "sent": 0.0,
+    "n": 0.0,
+    "surprise": 0.0,
+    "filing_tone": 0.0,
+    "ripple": 0.8980018496513367,
+    "ret_1": 0.07582739840804353,
+    "ret_5": 0.09837467921300269,
+    "vol_20": 0.06344739572349865,
+    "log_adv": 19.13757981360007,
+    "coverage": 0.0,
+    "first_break": 0.0
+   }
+  }
+ ]
+}
