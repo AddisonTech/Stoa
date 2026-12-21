@@ -14,14 +14,14 @@
    "rule_due": false
   },
   "no_news": {
-   "count": 7,
+   "count": 8,
    "words": "there was no news behind it that day",
    "examples": [
-    "2026-11-11 AAOI -0.68%",
     "2026-11-12 BLDR -3.13%",
     "2026-12-01 MSTR -1.37%",
     "2026-12-09 MSTR -1.74%",
-    "2026-12-17 MSTR -1.68%"
+    "2026-12-17 MSTR -1.68%",
+    "2026-12-18 RH -1.68%"
    ],
    "rule": "need_news",
    "rule_due": true
@@ -53,14 +53,14 @@
    "rule_due": true
   },
   "chased_jump": {
-   "count": 11,
+   "count": 13,
    "words": "it had jumped more than 5% the day before and gave some back",
    "examples": [
-    "2026-11-12 AAOI -3.60%",
-    "2026-11-30 SNDK -6.85%",
     "2026-12-01 CORZ -2.57%",
     "2026-12-10 MARA -7.27%",
-    "2026-12-17 GRAL -4.28%"
+    "2026-12-17 GRAL -4.28%",
+    "2026-12-18 AAOI -7.97%",
+    "2026-12-18 MSTR -0.67%"
    ],
    "rule": "skip_jumps",
    "rule_due": true
@@ -104,6 +104,7 @@
   "2026-12-14",
   "2026-12-15",
   "2026-12-16",
-  "2026-12-17"
+  "2026-12-17",
+  "2026-12-18"
  ]
 }
