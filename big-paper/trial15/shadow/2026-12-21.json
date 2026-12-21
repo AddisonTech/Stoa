@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-21",
+ "version": "t15-learn-20261203",
+ "picks": [
+  "AAOI",
+  "NTRA",
+  "META",
+  "VKTX",
+  "AAPL"
+ ],
+ "sha256": "abd726823e07e60a9198d7009427c51625d4e5d27b8ac980fdf4ce042ebf4761",
+ "locked_at": "2026-12-21T14:03:40.897715+00:00"
+}

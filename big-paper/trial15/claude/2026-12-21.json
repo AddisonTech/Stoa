@@ -1,0 +1,72 @@
+{
+ "status": "read",
+ "note": "19 new, 0 failed",
+ "spent_usd": 0.0019309650000000002,
+ "by_symbol": {
+  "AVGO": {
+   "sentiment": 0.3,
+   "materiality": 0.4,
+   "items": 2.0
+  },
+  "COGT": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "FCEL": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 2.0
+  },
+  "GS": {
+   "sentiment": 0.16666666666666666,
+   "materiality": 0.3,
+   "items": 3.0
+  },
+  "INTC": {
+   "sentiment": 0.3,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "MU": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "NTRA": {
+   "sentiment": -0.1,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "SAIL": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "SHOP": {
+   "sentiment": 0.1,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "SNDK": {
+   "sentiment": 0.4,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "USAR": {
+   "sentiment": 0.0,
+   "materiality": 0.3,
+   "items": 2.0
+  },
+  "VKTX": {
+   "sentiment": 0.2,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "WGO": {
+   "sentiment": 0.0,
+   "materiality": 0.5,
+   "items": 2.0
+  }
+ }
+}
