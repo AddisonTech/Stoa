@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-22",
+ "version": "t15-learn-20261218",
+ "picks": [
+  "TGT",
+  "CORZ",
+  "SAIL",
+  "AMAT",
+  "AAOI"
+ ],
+ "sha256": "2ae937a90e598a884236c77ff37f219a64c7a62c1ffb2311a10496857c90fd68",
+ "locked_at": "2026-12-22T14:03:35.502851+00:00"
+}

@@ -1,0 +1,87 @@
+{
+ "status": "read",
+ "note": "20 new, 0 failed",
+ "spent_usd": 0.0023790950000000003,
+ "by_symbol": {
+  "ACN": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "AMAT": {
+   "sentiment": -0.3,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "AMD": {
+   "sentiment": -0.3,
+   "materiality": 0.5,
+   "items": 1.0
+  },
+  "CIFR": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "CORZ": {
+   "sentiment": -0.1,
+   "materiality": 0.3,
+   "items": 2.0
+  },
+  "CRWV": {
+   "sentiment": 0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "GS": {
+   "sentiment": 0.0,
+   "materiality": 0.13333333333333333,
+   "items": 3.0
+  },
+  "HUT": {
+   "sentiment": 0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "INTC": {
+   "sentiment": 0.6,
+   "materiality": 0.7,
+   "items": 1.0
+  },
+  "KLAC": {
+   "sentiment": 0.2,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "KYMR": {
+   "sentiment": 0.1,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "LRCX": {
+   "sentiment": -0.2,
+   "materiality": 0.3,
+   "items": 2.0
+  },
+  "MSTR": {
+   "sentiment": 0.1,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "NOW": {
+   "sentiment": 0.1,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "TENB": {
+   "sentiment": 0.5,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "VKTX": {
+   "sentiment": 0.0,
+   "materiality": 0.6,
+   "items": 1.0
+  }
+ }
+}
