@@ -1,27 +1,27 @@
 {
  "reasons": {
   "bad_news": {
-   "count": 7,
+   "count": 9,
    "words": "bad news about it came out after the buy",
    "examples": [
-    "2026-11-04 HUT -14.02%",
-    "2026-11-12 MSTR -0.87%",
     "2026-12-04 HOOD -2.56%",
     "2026-12-09 CRWV -0.97%",
-    "2026-12-15 BMY -1.58%"
+    "2026-12-15 BMY -1.58%",
+    "2026-12-21 SNDK -4.20%",
+    "2026-12-21 MU -4.24%"
    ],
    "rule": null,
    "rule_due": false
   },
   "no_news": {
-   "count": 8,
+   "count": 10,
    "words": "there was no news behind it that day",
    "examples": [
-    "2026-11-12 BLDR -3.13%",
-    "2026-12-01 MSTR -1.37%",
     "2026-12-09 MSTR -1.74%",
     "2026-12-17 MSTR -1.68%",
-    "2026-12-18 RH -1.68%"
+    "2026-12-18 RH -1.68%",
+    "2026-12-21 VICR -6.14%",
+    "2026-12-21 AAOI -8.82%"
    ],
    "rule": "need_news",
    "rule_due": true
@@ -40,14 +40,14 @@
    "rule_due": false
   },
   "noise": {
-   "count": 21,
+   "count": 22,
    "words": "a normal day's wobble for a stock this jumpy",
    "examples": [
-    "2026-12-10 CRM -1.51%",
     "2026-12-14 DELL -0.36%",
     "2026-12-14 CRWV -5.55%",
     "2026-12-14 WULF -4.03%",
-    "2026-12-14 APLD -1.64%"
+    "2026-12-14 APLD -1.64%",
+    "2026-12-21 FCEL -8.04%"
    ],
    "rule": "skip_volatile",
    "rule_due": true
@@ -76,7 +76,7 @@
   }
  },
  "claude": {
-  "read": 72,
+  "read": 73,
   "right": 44
  },
  "reviewed_days": [
@@ -105,6 +105,7 @@
   "2026-12-15",
   "2026-12-16",
   "2026-12-17",
-  "2026-12-18"
+  "2026-12-18",
+  "2026-12-21"
  ]
 }
