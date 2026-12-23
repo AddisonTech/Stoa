@@ -1,0 +1,72 @@
+{
+ "status": "read",
+ "note": "18 new, 0 failed",
+ "spent_usd": 0.0021643350000000003,
+ "by_symbol": {
+  "AMD": {
+   "sentiment": 0.15,
+   "materiality": 0.2,
+   "items": 2.0
+  },
+  "APLD": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "AVGO": {
+   "sentiment": 0.2,
+   "materiality": 0.175,
+   "items": 2.0
+  },
+  "COCO": {
+   "sentiment": 0.0,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "CRDO": {
+   "sentiment": 0.0,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "CSCO": {
+   "sentiment": 0.2,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "KLAC": {
+   "sentiment": -0.1,
+   "materiality": 0.5,
+   "items": 1.0
+  },
+  "LITE": {
+   "sentiment": 0.0,
+   "materiality": 0.8,
+   "items": 1.0
+  },
+  "LRCX": {
+   "sentiment": -0.2,
+   "materiality": 0.5,
+   "items": 1.0
+  },
+  "MRVL": {
+   "sentiment": 0.25,
+   "materiality": 0.575,
+   "items": 2.0
+  },
+  "ORCL": {
+   "sentiment": -0.09999999999999999,
+   "materiality": 0.23333333333333336,
+   "items": 3.0
+  },
+  "QCOM": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "SSNC": {
+   "sentiment": 0.2,
+   "materiality": 0.2,
+   "items": 1.0
+  }
+ }
+}

@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-23",
+ "version": "t15-learn-20261221",
+ "picks": [
+  "SN",
+  "ELF",
+  "NET",
+  "DDOG",
+  "ANET"
+ ],
+ "sha256": "9521656ebefab3d50fd48f67ffd80c84d19a2e348446e0bb84693ae873d5086a",
+ "locked_at": "2026-12-23T14:03:46.477756+00:00"
+}
