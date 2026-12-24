@@ -1,0 +1,62 @@
+{
+ "status": "read",
+ "note": "12 new, 0 failed",
+ "spent_usd": 0.0013622550000000001,
+ "by_symbol": {
+  "COIN": {
+   "sentiment": 0.2,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "CRWD": {
+   "sentiment": 0.2,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "ELF": {
+   "sentiment": 0.3,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "LNG": {
+   "sentiment": 0.0,
+   "materiality": 0.15,
+   "items": 1.0
+  },
+  "LSCC": {
+   "sentiment": -0.1,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "MU": {
+   "sentiment": 0.2,
+   "materiality": 0.35,
+   "items": 2.0
+  },
+  "ORCL": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "PSQL": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "QCOM": {
+   "sentiment": 0.3,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "RH": {
+   "sentiment": 0.3,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "ZETA": {
+   "sentiment": 0.1,
+   "materiality": 0.1,
+   "items": 1.0
+  }
+ }
+}

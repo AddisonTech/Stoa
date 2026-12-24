@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-24",
+ "version": "t15-learn-20261222",
+ "picks": [
+  "QBTS",
+  "SNOW",
+  "NET",
+  "GDDY",
+  "MS"
+ ],
+ "sha256": "dde3c35ed5a0da49c055ba022387e6a18caa9a7ec449d3507c99d3da0cf712dd",
+ "locked_at": "2026-12-24T14:03:39.942414+00:00"
+}
