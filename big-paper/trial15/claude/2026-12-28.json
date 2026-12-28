@@ -1,0 +1,67 @@
+{
+ "status": "read",
+ "note": "14 new, 0 failed",
+ "spent_usd": 0.0018303150000000001,
+ "by_symbol": {
+  "AMD": {
+   "sentiment": -0.4,
+   "materiality": 0.6,
+   "items": 1.0
+  },
+  "ASML": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "ASX": {
+   "sentiment": 0.4,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "AVAV": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 2.0
+  },
+  "COHR": {
+   "sentiment": 0.2,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "CRWV": {
+   "sentiment": 0.5,
+   "materiality": 0.6,
+   "items": 1.0
+  },
+  "FCEL": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "HOOD": {
+   "sentiment": 0.0,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "KLAC": {
+   "sentiment": 0.3,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "MU": {
+   "sentiment": 0.0,
+   "materiality": 0.35,
+   "items": 2.0
+  },
+  "SNPS": {
+   "sentiment": 0.3,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "WOLF": {
+   "sentiment": 0.4,
+   "materiality": 0.5,
+   "items": 1.0
+  }
+ }
+}

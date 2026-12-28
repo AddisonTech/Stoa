@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-28",
+ "version": "t15-learn-20261223",
+ "picks": [
+  "CELH",
+  "FN",
+  "DELL",
+  "RBRK",
+  "ELF"
+ ],
+ "sha256": "d8d92220c611ae31d74316c57ade937a706e306b0b0c3dd1ffb98f8d06fdb2dd",
+ "locked_at": "2026-12-28T14:03:46.665801+00:00"
+}
