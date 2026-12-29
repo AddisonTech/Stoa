@@ -1,0 +1,57 @@
+{
+ "status": "read",
+ "note": "10 new, 0 failed",
+ "spent_usd": 0.001351295,
+ "by_symbol": {
+  "ALAB": {
+   "sentiment": 0.1,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "CDNS": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "COIN": {
+   "sentiment": -0.1,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "GOOG": {
+   "sentiment": 0.0,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "IONQ": {
+   "sentiment": 0.3,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "MSTR": {
+   "sentiment": -0.2,
+   "materiality": 0.6,
+   "items": 1.0
+  },
+  "MU": {
+   "sentiment": 0.0,
+   "materiality": 0.2,
+   "items": 1.0
+  },
+  "NET": {
+   "sentiment": -0.3,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "ORCL": {
+   "sentiment": -0.5,
+   "materiality": 0.5,
+   "items": 1.0
+  },
+  "SNPS": {
+   "sentiment": 0.1,
+   "materiality": 0.1,
+   "items": 1.0
+  }
+ }
+}

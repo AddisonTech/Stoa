@@ -1,0 +1,13 @@
+{
+ "session": "2026-12-29",
+ "version": "t15-learn-20261224",
+ "picks": [
+  "QBTS",
+  "DLTR",
+  "DELL",
+  "IONQ",
+  "CELH"
+ ],
+ "sha256": "5bb2c2a53aaf4cb928d2095abe39467c6110f5e8118d77a6bee8e367492f1e73",
+ "locked_at": "2026-12-29T14:03:33.736759+00:00"
+}
