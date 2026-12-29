@@ -9,9 +9,9 @@
   "principal_withdrawn": false,
   "milestone_alerted": false,
   "inception": null,
-  "last_close_session": "2026-12-28",
-  "last_close_equity": "109002.54",
-  "last_benchmark_close": "738.58",
+  "last_close_session": "2026-12-29",
+  "last_close_equity": "104257.95",
+  "last_benchmark_close": "736.27",
   "decided_sessions": [
     "2026-10-28",
     "2026-10-29",
@@ -45,7 +45,8 @@
     "2026-12-22",
     "2026-12-23",
     "2026-12-24",
-    "2026-12-28"
+    "2026-12-28",
+    "2026-12-29"
   ],
   "executed_sessions": [
     "2026-10-29",

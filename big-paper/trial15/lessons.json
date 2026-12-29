@@ -14,14 +14,14 @@
    "rule_due": false
   },
   "no_news": {
-   "count": 12,
+   "count": 13,
    "words": "there was no news behind it that day",
    "examples": [
-    "2026-12-18 RH -1.68%",
     "2026-12-21 VICR -6.14%",
     "2026-12-21 AAOI -8.82%",
     "2026-12-22 AAOI -0.54%",
-    "2026-12-24 FCEL -2.44%"
+    "2026-12-24 FCEL -2.44%",
+    "2026-12-28 SITM -4.42%"
    ],
    "rule": "need_news",
    "rule_due": true
@@ -40,14 +40,14 @@
    "rule_due": false
   },
   "noise": {
-   "count": 26,
+   "count": 27,
    "words": "a normal day's wobble for a stock this jumpy",
    "examples": [
-    "2026-12-21 FCEL -8.04%",
     "2026-12-22 KLAC -1.26%",
     "2026-12-22 AMAT -1.58%",
     "2026-12-24 MU -5.11%",
-    "2026-12-24 ORCL -2.41%"
+    "2026-12-24 ORCL -2.41%",
+    "2026-12-28 COHR -0.87%"
    ],
    "rule": "skip_volatile",
    "rule_due": true
@@ -66,17 +66,18 @@
    "rule_due": true
   },
   "costs": {
-   "count": 1,
+   "count": 2,
    "words": "it beat SPY, but not by enough to pay its trading costs",
    "examples": [
-    "2026-12-01 NOW -0.02%"
+    "2026-12-01 NOW -0.02%",
+    "2026-12-28 KLAC -0.01%"
    ],
    "rule": "cost_cap",
    "rule_due": false
   }
  },
  "claude": {
-  "read": 81,
+  "read": 83,
   "right": 47
  },
  "reviewed_days": [
@@ -109,6 +110,7 @@
   "2026-12-21",
   "2026-12-22",
   "2026-12-23",
-  "2026-12-24"
+  "2026-12-24",
+  "2026-12-28"
  ]
 }
