@@ -188,7 +188,8 @@ def memory(rows: pd.DataFrame, hist: pd.DataFrame | None = None) -> pd.DataFrame
 
     def mean(st: pd.DataFrame, col: str) -> np.ndarray:
         n = st["n"].to_numpy(dtype=float)
-        return np.where(n > 0, st[col].to_numpy(dtype=float) / np.maximum(n, 1), np.nan)
+        out: np.ndarray = np.where(n > 0, st[col].to_numpy(dtype=float) / np.maximum(n, 1), np.nan)
+        return out
 
     out = {}
     for col, name in (("s", "mem_edge"), ("h", "mem_hit")):

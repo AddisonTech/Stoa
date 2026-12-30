@@ -168,7 +168,7 @@ class RollVar:
         ok = (self.nobs >= max(self.minp, 1)) & (self.nobs > 1)
         var = np.where(ok, self.ssq / np.where(ok, self.nobs - 1, 1.0), np.nan)
         with np.errstate(invalid="ignore"):
-            out = np.sqrt(var)
+            out: np.ndarray = np.sqrt(var)
         out[var < 0] = 0.0
         return out
 

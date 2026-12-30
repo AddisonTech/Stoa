@@ -53,7 +53,7 @@ def cool_off_price(bars: pd.DataFrame, day: date) -> float | None:
         j = int(np.searchsorted(tns, tns[k] - 5 * minute, side="right")) - 1
         if j < 0 or closes[j] <= 0:
             continue
-        r5 = abs(closes[k] / closes[j] - 1)
+        r5 = float(abs(closes[k] / closes[j] - 1))
         peak = max(peak, r5)
         done = int(tns[k]) + minute  # this minute's close is known from here on
         if done >= first_ns and peak > 0 and r5 <= peak * COOL_SHARE:

@@ -162,7 +162,8 @@ def select_events(panel: pd.DataFrame, pre: pd.DataFrame) -> pd.DataFrame:
     prior = np.rint(np.expm1(panel["coverage"].to_numpy(dtype=float)) * pn.BASELINE_SESSIONS)
     rows = panel.assign(prior_60=prior)[small & (prior <= THIN_MAX)]
     out = rows.merge(pre, on=["symbol", "sidx"], how="inner")
-    return out.sort_values(["sidx", "symbol"]).reset_index(drop=True)
+    done: pd.DataFrame = out.sort_values(["sidx", "symbol"]).reset_index(drop=True)
+    return done
 
 
 def events() -> pd.DataFrame:

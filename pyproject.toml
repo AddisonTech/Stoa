@@ -114,4 +114,7 @@ filterwarnings = [
     "ignore::DeprecationWarning:exchange_calendars.*",
     "ignore:Series.values returning an ndarray:FutureWarning",
     "ignore:Series.values returning an ndarray",
+    # scikit-learn 1.10 renamed LogisticRegression's C to alpha (C goes in 1.14). The v1 model
+    # keeps C, so its results do not move; switching is its own change before 1.14.
+    "ignore:'C' was deprecated in version 1.10:FutureWarning",
 ]

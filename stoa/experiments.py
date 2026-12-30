@@ -112,7 +112,8 @@ def pbo(trial_returns: np.ndarray, blocks: int = 8) -> float:
         def sharpe_cols(rows: np.ndarray) -> np.ndarray:
             sub = m[rows]
             sd = sub.std(axis=0, ddof=1)
-            return np.where(sd > 0, sub.mean(axis=0) / np.where(sd > 0, sd, 1), 0.0)
+            out: np.ndarray = np.where(sd > 0, sub.mean(axis=0) / np.where(sd > 0, sd, 1), 0.0)
+            return out
 
         best = int(np.argmax(sharpe_cols(is_idx)))
         oos = sharpe_cols(oos_idx)

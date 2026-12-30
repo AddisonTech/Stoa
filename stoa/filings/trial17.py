@@ -258,7 +258,8 @@ def counts_from(accepted: Iterable[pd.Timestamp]) -> list[date | None]:
 
 
 def open_time(day: date) -> pd.Timestamp:
-    return pd.Timestamp(clock._calendar().session_open(pd.Timestamp(day)))
+    at: pd.Timestamp = pd.Timestamp(clock._calendar().session_open(pd.Timestamp(day)))
+    return at
 
 
 def rebalance_days(start: date, end: date) -> list[date]:

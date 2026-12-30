@@ -58,7 +58,8 @@ def validate_bars(symbol: str, df: pd.DataFrame) -> pd.DataFrame:
 
 
 def latest_session(bars: Bars, symbol: str) -> date:
-    return pd.Timestamp(bars[symbol].index[-1]).date()
+    day: date = pd.Timestamp(bars[symbol].index[-1]).date()
+    return day
 
 
 def require_fresh(bars: Bars, symbols: list[str], session: date) -> None:
