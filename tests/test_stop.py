@@ -33,7 +33,7 @@ def test_the_shipped_config_stops_only_the_shadow_scoreboard() -> None:
     s = load_settings(ROOT / "config" / "default.yaml")
     assert s.stop.shadow
     assert not s.stop.usd100 and s.usd100.strategy == "mirror_trial15"  # back on, 2026-11-03
-    assert not s.stop.big_paper and s.big_paper.strategy == "trial15"  # back on, 2026-10-29
+    assert not s.stop.big_paper and s.big_paper.strategy == "trial21"  # trial 21, 2026-12-30
     assert s.risk.kill_switch_drawdown_pct == D("0.25")
     assert s.big_paper.enabled  # on, so the 9:45 am run can sell; the stop keeps it from buying
 

@@ -812,3 +812,21 @@ Each passes only drawdown against holding both funds (it holds the funds a third
 ## Big paper's Linux runs pinned to ubuntu-24.04 (2026-11-30)
 
 GitHub moved ubuntu-latest to Ubuntu 26.04, which has no Python 3.12.10 build, so every big paper run on Linux (EXECUTE, SUMMARY, scoreboard, nightly learning) failed at Set up Python from at least 2026-11-26. The Linux side of bigpaper.yml now runs on ubuntu-24.04, so both sides keep 3.12.10 as the rolling state was built with. Windows runs are unchanged.
+
+## Trial 21: the same brain, spread out
+
+Decided 2026-12-30 by the owner, after the big paper account lost six days in a row. Rules: `stoa/newsbrain/trial21.py`, `spec()`, spec hash `712a18c91e04938c`, registry `trial21:preregistration`. The 9:00 am picks run writes them to the registry before the first trial 21 order, once (`python -m stoa.newsbrain preregister21` does the same by hand).
+
+**Why.** Through the 2026-12-29 close trial 15 held about 20% of the account in each of 5 stocks. Of its 155 graded picks, 98 were Information Technology, and on 16 of 31 graded days at least 4 of the 5 came from one sector. 86 of the 155 beat SPY after costs (55.5%): average edge +0.35% a pick, average win +3.69%, average loss -3.80%. The day's 5 together swung 3.94% a day against SPY after costs (standard deviation over the 31 days). The account closed at $104,257.95, 10.5% under its 2026-12-18 high of $116,524.30. An edge that small cannot be told from luck through swings that large, and five stocks from one theme make the swings.
+
+**What changes.** `big_paper.strategy: trial21`. Every trading day the 9:00 am job ranks every stock the brain scores, as before, walks down that ranking and takes a stock unless 4 already taken share its sector, until it has 20. At 9:45 am what is held and not picked is sold and the 20 are bought at (equity x 0.98) / 20 each, so 2% stays in cash. A stock picked again is kept and resized. A stock's sector is the one in `stoa/reference` (11 sectors), else the sector of its SEC industry code, else Unknown, which is capped at 4 like any sector. The account's position limit is 20 and its order limit 40 a day, so neither decides which picks are held.
+
+**What does not change.** The brain: its model, its nightly learner and takeover rule, its nightly review and rules, its reader and Claude's second reading, all as registered for trial 15 (spec `557c95176a137379`). Nothing is retrained or tuned. The rails are trial 15's: the 25% kill switch and the price sanity check stay; the regime filter, the correlation limit, the daily loss stop and the stops stay off. Trial 15's top 5 is still listed, locked and graded every day in `big-paper/trial15/`, and the $100 account still mirrors it; each pick's 9:00 am price is now kept beside the pick, because the big account's plan no longer lists every one of the top 5.
+
+**The line, read once.** Each pick is graded as in trial 15 (9:45 am to 9:45 am against SPY after costs). A list's edge for a day is the mean over its graded picks; its swing is the standard deviation of that daily edge. On the first 20 sessions graded for both lists, the spread stays if its swing is smaller than the top 5's and its average daily edge divided by its swing is at least the top 5's. Otherwise `big_paper.strategy` goes back to `trial15`, as its own recorded decision. The 5:15 pm summary and the dashboard show both lists every day and the outcome on the day the 20th session is graded.
+
+**What this cannot show.** Twenty sessions cannot say whether the brain has an edge; the line only decides which of the two lists the paper account follows. No top 20 list was graded before the rules were written: 20 and 4 were set from the concentration above, not from any result.
+
+**Records.** `big-paper/trial21/picks/<session>.json` (the 20, each with its sector and what it saw) and `big-paper/trial21/days.jsonl` (grades) on the state branch, beside trial 15's.
+
+**Undo.** `big_paper.strategy: trial15` puts the account back on the top 5 at its next 9:00 am run, as its own recorded decision. Nothing of trial 15's was removed.

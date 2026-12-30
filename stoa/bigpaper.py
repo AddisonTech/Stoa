@@ -72,7 +72,7 @@ from stoa.features import build_features, cell, slice_features
 from stoa.journal import Journal
 from stoa.live import live_calendar
 from stoa.models import ClosedTrade, Holding, PlannedOrder, PositionMeta, Side, dec
-from stoa.newsbrain import learn15, review15, trial13, trial15
+from stoa.newsbrain import learn15, review15, trial13, trial15, trial21
 from stoa.newsbrain import spycore as sc
 from stoa.newsbrain import trial as t9
 from stoa.overlay import Overlay, OverlayState, account_settings
@@ -143,6 +143,7 @@ class BigRuntime:
     chosen: list[dict[str, Any]] | None = None  # trial 15: what the morning's picks saw
     claude_news: Any = None  # trial 15: the day's news behind the top 20, for Claude's reading
     claude_client: Any = None  # anthropic client for that reading, injectable
+    groups: dict[str, str] | None = None  # trial 21: the sector of each stock on the morning's list
 
     def __post_init__(self) -> None:
         self.notifier = Tagged(self.notifier, self.base.big_paper.tag)
@@ -158,8 +159,15 @@ class BigRuntime:
 
     @property
     def top5(self) -> bool:
-        """Trial 15: the top 5 by conviction every day, equal weight, idle money in cash."""
-        return self.strategy == "trial15"
+        """Trial 15's day and rails: the brain's picks by conviction every day at equal
+        weight, idle money in cash. Trial 21 runs the same day with 20 picks (``spread``)."""
+        return self.strategy in ("trial15", "trial21")
+
+    @property
+    def spread(self) -> bool:
+        """Trial 21: the top 20 by conviction, at most 4 from one sector, a twentieth each.
+        Trial 15's top 5 is still listed and graded beside it."""
+        return self.strategy == "trial21"
 
     @property
     def core(self) -> bool:
@@ -176,6 +184,8 @@ class BigRuntime:
         """The trial and where idle money sits, for the alerts."""
         if self.stopped:
             return "Stopped by the owner"
+        if self.spread:
+            return "Trial 21, 20 picks a day across sectors, idle money in cash"
         if self.top5:
             return "Trial 15, top 5 a day, idle money in cash"
         return f"Trial {self.strategy.removeprefix('trial')}, idle money in " + (
@@ -187,7 +197,9 @@ class BigRuntime:
         """The account's settings: its trial's size cap, its starting money, its state folder.
 
         Trial 12's are the config's own (20% a position, 5 positions), as its backtest ran;
-        trial 14's are trial 12's.
+        trial 14's are trial 12's. Trial 21 holds 20 at a time: its position limit is 20 and
+        its order limit 40 a day (20 sales and 20 buys), so neither decides which picks are
+        held.
         """
         bp = self.base.big_paper
         if self.overlaid:
@@ -195,6 +207,9 @@ class BigRuntime:
         else:
             bt = self.base.backtest.model_copy(update={"starting_equity": bp.starting_equity})
             s = self.base.model_copy(update={"backtest": bt})
+        if self.spread:
+            room = {"max_positions": trial21.PICKS, "max_orders_per_day": 2 * trial21.PICKS}
+            s = s.model_copy(update={"risk": s.risk.model_copy(update=room)})
         return s.model_copy(update={"state": s.state.model_copy(update={"dir": bp.state_dir})})
 
     @property
@@ -423,7 +438,13 @@ def feed_signals(rt: BigRuntime, session: date, now: datetime) -> list[event_sig
         rules = active_rules15(rt)
         if rules:
             log.info("trial 15 rules in use: %s", rules)
-        chosen = trial15.choose(review15.apply_rules(rows, rules), sic)
+        if rt.spread:
+            # Trial 21: the whole ranking, then the top 5 (still listed and graded) and the
+            # 20 taken down the ranking with at most 4 from one sector, best first.
+            ranked = trial15.choose(review15.apply_rules(rows, rules), sic, max(len(rows), 1))
+            chosen, rt.groups = trial21.shortlist(ranked, sic)
+        else:
+            chosen = trial15.choose(review15.apply_rules(rows, rules), sic)
         rt.chosen = trial15.records(chosen)
         try:
             from stoa.newsbrain import claude15
@@ -948,7 +969,11 @@ def _picks15(rt: BigRuntime, force: bool) -> Result:
 
     Each order's reference price is the latest trade at 9:00 am (pre-market when there is
     one), so the sanity check at 9:45 am catches a move after the plan, not the overnight
-    news the pick is about."""
+    news the pick is about.
+
+    Trial 21 (``rt.spread``) runs the same morning on the same ranking: it buys 20, taken
+    down the ranking with at most 4 from one sector, at (equity x 0.98) / 20 each. The top 5
+    are still saved as trial 15's picks, so that record and the $100 mirror carry on."""
     s = rt.settings
     now = rt.now()
     session = picks_session(now, s)
@@ -978,16 +1003,37 @@ def _picks15(rt: BigRuntime, force: bool) -> Result:
                 "No buys today; what is held is sold and the money stays in cash. The news "
                 f"brain's data is not ready: {exc}."
             )
-        sigs = sigs[: trial15.PICKS]
+    top5 = sigs[: trial15.PICKS]  # trial 15's list: bought under trial 15, recorded under 21
+    groups: dict[str, str] = {}
+    if rt.spread:
+        if not rt.dry and not rt.stopped:
+            notes += register21(rt)
+        groups = {
+            x.symbol: (rt.groups or {}).get(x.symbol) or trial21.group(x.symbol) for x in sigs
+        }
+        by_symbol = {x.symbol: x for x in sigs}
+        sigs = [by_symbol[n] for n in trial21.pick(list(by_symbol), groups.__getitem__)]
+        if sigs:
+            tally: dict[str, int] = {}
+            for x in sigs:
+                tally[groups[x.symbol]] = tally.get(groups[x.symbol], 0) + 1
+            notes.append(
+                f"{len(sigs)} picks, at most {trial21.GROUP_CAP} from one sector: "
+                + ", ".join(f"{g} {n}" for g, n in sorted(tally.items(), key=lambda kv: -kv[1]))
+                + "."
+            )
+    else:
+        sigs = top5
     equity = state.last_close_equity or account.equity
-    symbols = sorted({x.symbol for x in sigs} | set(held))
+    symbols = sorted({x.symbol for x in sigs} | {x.symbol for x in top5} | set(held))
     try:
         ref = broker.latest_prices(symbols) if symbols else {}
     except Exception as exc:  # the plan still sells; buys need a price
         log.warning("no 9:00 am prices: %s", exc)
         ref = {}
     frac = {sym: broker.asset(sym).fractionable for sym in symbols}
-    orders = trial15.plan_orders(sigs, held, equity, ref, frac)
+    planner = trial21.plan_orders if rt.spread else trial15.plan_orders
+    orders = planner(sigs, held, equity, ref, frac)
     if sigs and not rt.dry and not rt.stopped:
         notes += claude15_lines(rt, session, sigs)
     unpriced = [x.symbol for x in sigs if x.symbol not in held and not ref.get(x.symbol)]
@@ -1027,9 +1073,12 @@ def _picks15(rt: BigRuntime, force: bool) -> Result:
                 {"symbol": x.symbol, "conviction": x.score, "rank": i + 1, "detail": x.detail}
                 for i, x in enumerate(sigs)
             ],
+            top5=[x.symbol for x in top5],
             notes=notes,
         )
-        save_picks15(rt, session, sigs)
+        save_picks15(rt, session, top5, ref)
+        if rt.spread:
+            save_picks21(rt, session, sigs, groups, ref)
     if plan.orders or not rt.stopped:
         send(rt, result, picks_alert(plan.orders, sigs, None, notes, session, rt.label))
     result.plan = plan
@@ -1514,7 +1563,14 @@ def _summary(rt: BigRuntime, force: bool) -> Result:
     if not rt.base.stop.shadow:
         lines.append(shadow_summary_line(rt, now))
     if rt.top5:
-        lines += summary15_lines(rt, session)
+        top5_lines = summary15_lines(rt, session)  # grades the top 5 first: 21 compares to it
+        if rt.spread:
+            lines += summary21_lines(rt, session)
+            lines.append(
+                "The top 5 list, still graded every day (this account no longer buys it; "
+                "the $100 account mirrors it):"
+            )
+        lines += top5_lines
     send(rt, result, alerts.Alert(title=f"Day summary {session}", message="\n".join(lines)))
     return result
 
@@ -1526,42 +1582,112 @@ def dir15(rt: BigRuntime) -> Path:
     return rt.root / "trial15"
 
 
-def save_picks15(rt: BigRuntime, session: date, sigs: list[event_signals.Signal]) -> None:
-    """The morning's picks and what each saw, for the summary's grading and the nightly
-    review (trial15/picks/<session>.json, committed with the account's state)."""
+def dir21(rt: BigRuntime) -> Path:
+    return rt.root / "trial21"
+
+
+def _save_picks(
+    rt: BigRuntime,
+    folder: Path,
+    session: date,
+    sigs: list[event_signals.Signal],
+    ref: Mapping[str, Decimal] | None = None,
+    groups: Mapping[str, str] | None = None,
+) -> None:
     seen = {str(r.get("symbol")): r for r in rt.chosen or []}
+    picks: list[dict[str, Any]] = []
+    for i, x in enumerate(sigs):
+        pick: dict[str, Any] = {
+            "rank": i + 1,
+            "symbol": x.symbol,
+            "conviction": x.score,
+            "detail": x.detail,
+            "saw": seen.get(x.symbol, {}),
+        }
+        if groups is not None:
+            pick["sector"] = groups.get(x.symbol, "Unknown")
+        px = (ref or {}).get(x.symbol)
+        if px is not None and px > 0:
+            pick["ref_price"] = str(px)  # the 9:00 am price, for the $100 mirror's price check
+        picks.append(pick)
     body = {
         "session": session.isoformat(),
         "model": rt.base.big_paper.model or FROZEN_VERSION,
-        "picks": [
-            {
-                "rank": i + 1,
-                "symbol": x.symbol,
-                "conviction": x.score,
-                "detail": x.detail,
-                "saw": seen.get(x.symbol, {}),
-            }
-            for i, x in enumerate(sigs)
-        ],
+        "picks": picks,
     }
-    out = dir15(rt) / "picks" / f"{session.isoformat()}.json"
+    out = folder / "picks" / f"{session.isoformat()}.json"
     out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(json.dumps(body, indent=1) + "\n", encoding="utf-8")
 
 
-def picks15(rt: BigRuntime, session: date) -> list[dict[str, Any]]:
-    path = dir15(rt) / "picks" / f"{session.isoformat()}.json"
+def _picks_in(folder: Path, session: date) -> list[dict[str, Any]]:
+    path = folder / "picks" / f"{session.isoformat()}.json"
     if not path.exists():
         return []
     return list(json.loads(path.read_text(encoding="utf-8"))["picks"])
 
 
-def graded15(rt: BigRuntime) -> list[dict[str, Any]]:
-    path = dir15(rt) / "days.jsonl"
+def _graded_in(folder: Path) -> list[dict[str, Any]]:
+    path = folder / "days.jsonl"
     if not path.exists():
         return []
     lines = path.read_text(encoding="utf-8").splitlines()
     return [json.loads(x) for x in lines if x.strip()]
+
+
+def save_picks15(
+    rt: BigRuntime,
+    session: date,
+    sigs: list[event_signals.Signal],
+    ref: Mapping[str, Decimal] | None = None,
+) -> None:
+    """The morning's picks and what each saw, for the summary's grading and the nightly
+    review (trial15/picks/<session>.json, committed with the account's state). Each pick's
+    9:00 am price is kept beside it: under trial 21 the big account's plan no longer lists
+    every one of the top 5, and the $100 mirror still needs that price."""
+    _save_picks(rt, dir15(rt), session, sigs, ref)
+
+
+def save_picks21(
+    rt: BigRuntime,
+    session: date,
+    sigs: list[event_signals.Signal],
+    groups: Mapping[str, str],
+    ref: Mapping[str, Decimal] | None = None,
+) -> None:
+    """Trial 21's 20 for the morning, each with its sector and what it saw
+    (trial21/picks/<session>.json)."""
+    _save_picks(rt, dir21(rt), session, sigs, ref, groups)
+
+
+def picks15(rt: BigRuntime, session: date) -> list[dict[str, Any]]:
+    return _picks_in(dir15(rt), session)
+
+
+def picks21(rt: BigRuntime, session: date) -> list[dict[str, Any]]:
+    return _picks_in(dir21(rt), session)
+
+
+def graded15(rt: BigRuntime) -> list[dict[str, Any]]:
+    return _graded_in(dir15(rt))
+
+
+def graded21(rt: BigRuntime) -> list[dict[str, Any]]:
+    return _graded_in(dir21(rt))
+
+
+def register21(rt: BigRuntime) -> list[str]:
+    """Trial 21's rules go in the registry before its first order, once. A registry that
+    cannot be written is said in the alert; it never stops the morning."""
+    try:
+        from stoa.experiments import Registry
+
+        if trial21.preregister(Registry(rt.base.registry_path)):
+            return [f"Trial 21's rules are in the registry (spec {trial21.spec_hash()})."]
+        return []
+    except Exception as exc:
+        log.warning("trial 21 pre-registration failed: %s", exc)
+        return [f"Trial 21's rules could not be written to the registry ({exc})."]
 
 
 def prices945(rt: BigRuntime) -> Any:
@@ -1576,9 +1702,19 @@ def prices945(rt: BigRuntime) -> Any:
 def grade15(rt: BigRuntime, session: date) -> dict[str, Any] | None:
     """Grade the picks bought at 9:45 am on the session before ``session`` and sold at
     9:45 am on ``session``, once, into trial15/days.jsonl."""
+    return _grade(rt, dir15(rt), session)
+
+
+def grade21(rt: BigRuntime, session: date) -> dict[str, Any] | None:
+    """Trial 21's 20 of the session before ``session``, graded like trial 15's picks, once,
+    into trial21/days.jsonl."""
+    return _grade(rt, dir21(rt), session)
+
+
+def _grade(rt: BigRuntime, folder: Path, session: date) -> dict[str, Any] | None:
     before = clock.previous_session(session)
-    done = {d["session"] for d in graded15(rt)}
-    picks = picks15(rt, before)
+    done = {d["session"] for d in _graded_in(folder)}
+    picks = _picks_in(folder, before)
     if not picks or before.isoformat() in done:
         return None
     syms = [str(p["symbol"]) for p in picks]
@@ -1590,7 +1726,7 @@ def grade15(rt: BigRuntime, session: date) -> dict[str, Any] | None:
         "sold": session.isoformat(),
         "picks": trial15.grade(syms, entry, exit_, adv),
     }
-    path = dir15(rt) / "days.jsonl"
+    path = folder / "days.jsonl"
     path.parent.mkdir(parents=True, exist_ok=True)
     with path.open("a", encoding="utf-8") as fh:
         fh.write(json.dumps(day) + "\n")
@@ -1933,6 +2069,84 @@ def summary15_lines(rt: BigRuntime, session: date) -> list[str]:
     except Exception as exc:
         log.warning("trial 15 grading failed: %s", exc)
         lines.append(f"Trial 15 grading failed tonight ({exc}); it retries tomorrow.")
+    return lines
+
+
+def _share(x: float | None, signed: bool = True) -> str:
+    return "n/a" if x is None else (f"{x:+.2%}" if signed else f"{x:.2%}")
+
+
+def compare21_line(rt: BigRuntime) -> str:
+    """The two lists on the sessions graded for both, against trial 21's registered line."""
+    c = trial21.compare(graded21(rt), graded15(rt))
+    n = c["sessions"]
+    if not n:
+        return f"Trial 21 against the top 5: no day graded for both yet; read after {c['needed']}."
+    a, b = c["spread"], c["top5"]
+    text = (
+        f"Trial 21 against the top 5 over the same {n} graded day{'' if n == 1 else 's'}: the "
+        f"20 average {_share(a['avg_edge'])} a day against SPY, the top 5 "
+        f"{_share(b['avg_edge'])}."
+    )
+    if a["swing"] is not None and b["swing"] is not None:
+        text += (
+            f" Daily swing: {_share(a['swing'], False)} for the 20, "
+            f"{_share(b['swing'], False)} for the top 5."
+        )
+    if c["keep"] is None:
+        return text + f" The line is read once, after {c['needed']} days."
+    if c["keep"]:
+        return text + f" Read on those {n} days (through {c['through']}): the spread stays."
+    return (
+        text + f" Read on those {n} days (through {c['through']}): the spread did not pass its "
+        "line. Going back to the top 5 is the owner's recorded decision."
+    )
+
+
+def summary21_lines(rt: BigRuntime, session: date) -> list[str]:
+    """Trial 21's lines in the 5:15 pm summary: today's 20 so far against SPY, the 20 of the
+    session before graded 9:45 am to 9:45 am after costs, and the two lists side by side
+    against the registered line. A grading failure never stops the summary."""
+    lines: list[str] = []
+    try:
+        day = grade21(rt, session)
+        today = picks21(rt, session)
+        if today:
+            syms = [str(p["symbol"]) for p in today]
+            at = prices945(rt)(session, {*syms, "SPY"})
+            bars = fetch_bars(rt, syms, session)
+
+            def so_far(sym: str) -> float | None:
+                b = bars.get(sym)
+                if b is None or not len(b) or b.index[-1].date() != session or not at.get(sym):
+                    return None
+                return float(cell(b, b.index[-1], "close")) / float(at[sym]) - 1
+
+            got = {sym: r for sym in syms if (r := so_far(sym)) is not None}
+            spy = so_far("SPY")
+            if got:
+                best, worst = max(got, key=got.__getitem__), min(got, key=got.__getitem__)
+                lines.append(
+                    f"Today's {len(syms)} picks together, 9:45 am to the close: "
+                    f"{alerts.pct(sum(got.values()) / len(got))}"
+                    + (f" (SPY {alerts.pct(spy)})" if spy is not None else "")
+                    + f". Best {best} {alerts.pct(got[best])}, worst {worst} "
+                    f"{alerts.pct(got[worst])}."
+                )
+            else:
+                lines.append(f"Today's {len(syms)} picks: no prices yet.")
+        if day is not None:
+            graded = [g for g in day["picks"] if g["hit"] is not None]
+            hits = sum(1 for g in graded if g["hit"])
+            edge = trial21.day_edge(day)
+            lines.append(
+                f"The {len(day['picks'])} picks of {day['session']}, 9:45 am to 9:45 am after "
+                f"costs: together {_share(edge)} against SPY; {hits} of {len(graded)} beat it."
+            )
+        lines.append(compare21_line(rt))
+    except Exception as exc:
+        log.warning("trial 21 grading failed: %s", exc)
+        lines.append(f"Trial 21 grading failed tonight ({exc}); it retries tomorrow.")
     return lines
 
 

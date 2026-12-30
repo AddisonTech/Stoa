@@ -265,8 +265,8 @@ dashboard:
 
 big_paper:                         # a news brain trial on its own ~$100,000 Alpaca paper account (stoa/bigpaper.py)
   enabled: true                    # on since 2026-10-28; trades only with ALPACA_BIG_PAPER_KEY_ID and ALPACA_BIG_PAPER_SECRET set
-  strategy: trial15                # trial15: top 5 by conviction a day, equal weight, 2% cash (spec 557c95176a137379); trial12 (e75fa8775469de92), trial13 (its overlay) and trial14 (f385bc9d5040ef7b) stay in the code
-  idle_money: cash                 # where money not in a pick sits: spy (trials 12 and 13) or cash (trials 14 and 15); SPY stays the benchmark line
+  strategy: trial21                # trial21, 2026-12-30: the same brain's top 20 by conviction a day, at most 4 from one sector, equal weight, 2% cash (spec 712a18c91e04938c); trial15 (top 5, spec 557c95176a137379) is still listed and graded beside it; trial12 (e75fa8775469de92), trial13 (its overlay) and trial14 (f385bc9d5040ef7b) stay in the code
+  idle_money: cash                 # where money not in a pick sits: spy (trials 12 and 13) or cash (trials 14, 15 and 21); SPY stays the benchmark line
   feed_dir: state/big-paper-feed   # the news brain's rolling state, built by the 8:15 am feed (stoa/newsbrain/feed.py)
   feed_repo: ASmith91/stoa-feed    # private Hugging Face dataset keeping feed_dir (HF_TOKEN), never stoa-state or this repo
   state_dir: state/big-paper       # its own state, never the $100 account's

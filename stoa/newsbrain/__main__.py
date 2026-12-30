@@ -369,6 +369,16 @@ def main(argv: list[str]) -> int:
         settings = load_settings(Path("config/default.yaml"))
         trial15.preregister(Registry(settings.registry_path))  # written once, never rewritten
         print(f"trial 15 pre-registered in {settings.registry_path} (spec {trial15.spec_hash()})")
+    elif job == "preregister21":
+        from pathlib import Path
+
+        from stoa.config import load_settings
+        from stoa.experiments import Registry
+        from stoa.newsbrain import trial21
+
+        settings = load_settings(Path("config/default.yaml"))
+        trial21.preregister(Registry(settings.registry_path))  # written once, never rewritten
+        print(f"trial 21 pre-registered in {settings.registry_path} (spec {trial21.spec_hash()})")
     elif job == "learnbase":
         from stoa.newsbrain import learn15
 

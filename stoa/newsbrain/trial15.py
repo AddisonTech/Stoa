@@ -274,10 +274,15 @@ def plan_orders(
     equity: Decimal,
     ref_prices: Mapping[str, Decimal],
     fractionable: Mapping[str, bool],
+    *,
+    n: int = PICKS,
+    reason: str = "trial15_pick",
+    dropped: str = "held one session; not in the new top 5",
 ) -> list[PlannedOrder]:
     """Sell what is held and not picked; buy each new pick at (equity x 0.98) / 5; resize a
-    pick already held to that weight. Sells come first."""
-    target = target_notional(equity)
+    pick already held to that weight. Sells come first. Trial 21 buys 20 the same way: ``n``
+    is how many share the money, ``reason`` and ``dropped`` its own words on the orders."""
+    target = target_notional(equity, n)
     want = {x.symbol: x for x in picks}
     sells: list[PlannedOrder] = []
     buys: list[PlannedOrder] = []
@@ -292,7 +297,7 @@ def plan_orders(
                     qty=pos.qty,
                     ref_price=pos.current_price,
                     reason="hold_period",
-                    thesis="held one session; not in the new top 5",
+                    thesis=dropped,
                 )
             )
             continue
@@ -338,7 +343,7 @@ def plan_orders(
                 side=Side.BUY,
                 notional=target,
                 ref_price=px,
-                reason="trial15_pick",
+                reason=reason,
                 probability=x.score,
                 thesis=x.detail,
             )

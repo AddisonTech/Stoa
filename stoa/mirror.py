@@ -254,6 +254,16 @@ def _ref_prices(files: Files, settings: Settings, session: date) -> tuple[dict[s
     return out, ""
 
 
+def _own_ref(pick: Mapping[str, Any]) -> Decimal | None:
+    """The 9:00 am price kept beside the pick itself. Under trial 21 the big account's plan
+    lists its own 20, which need not hold every one of the top 5."""
+    try:
+        px = Decimal(str(pick.get("ref_price")))
+    except (ArithmeticError, ValueError):
+        return None
+    return px if px > 0 else None
+
+
 def load_picks(settings: Settings, session: date, files: Files) -> Picks | Missing:
     """That session's 5 picks, from a fresh copy of the state branch."""
     source = files.refresh()
@@ -295,7 +305,7 @@ def load_picks(settings: Settings, session: date, files: Files) -> Picks | Missi
                 symbol=sym,
                 conviction=float(conv) if isinstance(conv, int | float) else None,
                 detail=str(p.get("detail") or ""),
-                ref_price=refs.get(sym),
+                ref_price=refs.get(sym) or _own_ref(p),
             )
         )
         if len(picks) == PICKS:

@@ -352,6 +352,7 @@ def big_paper(settings: Settings) -> dict[str, Any]:
         "trades": trade_log(records, state),
         "kill_switch": state.kill_switch.active,
         "trial15": trial15_card(root),
+        "trial21": trial21_card(root),
     }
 
 
@@ -370,6 +371,30 @@ def trial15_card(root: Path) -> dict[str, Any]:
     if picks:
         latest = json.loads(picks[-1].read_text(encoding="utf-8"))
     return {"tally": trial15.tally(days), "last_day": days[-1] if days else None, "latest": latest}
+
+
+def trial21_card(root: Path) -> dict[str, Any]:
+    """Trial 21's 20 picks: the latest morning's list, the last graded day and the two lists
+    side by side on the sessions graded for both."""
+    from stoa.newsbrain import trial21
+
+    def days_in(folder: Path) -> list[dict[str, Any]]:
+        path = folder / "days.jsonl"
+        if not path.exists():
+            return []
+        return [json.loads(x) for x in path.read_text(encoding="utf-8").splitlines() if x.strip()]
+
+    folder = root / "trial21"
+    days = days_in(folder)
+    latest: dict[str, Any] | None = None
+    picks = sorted((folder / "picks").glob("*.json")) if (folder / "picks").exists() else []
+    if picks:
+        latest = json.loads(picks[-1].read_text(encoding="utf-8"))
+    return {
+        "compare": trial21.compare(days, days_in(root / "trial15")),
+        "last_day": days[-1] if days else None,
+        "latest": latest,
+    }
 
 
 def mirror_card(settings: Settings, state: State) -> dict[str, Any] | None:
@@ -1056,7 +1081,21 @@ INTRO_TRIAL15 = (
     "from 9:45 am to 9:45 am the next session after costs; the owner's target is 75%. "
     "Kept apart from the $100 account above.</p>"
 )
-INTROS = {"trial13": INTRO_TRIAL13, "trial14": INTRO_TRIAL14, "trial15": INTRO_TRIAL15}
+INTRO_TRIAL21 = (
+    '<p class="muted small">Its own $100,000 Alpaca paper account runs trial 21 since '
+    "2026-12-30: the same brain as trial 15, spread out. Every trading day it buys the 20 "
+    "stocks the brain is most sure of, at most 4 from one sector, a twentieth of the account "
+    "each with 2% kept in cash, and sells yesterday's at 9:45 am. No SPY. The top 5 are still "
+    "listed and graded beside it, and after 20 graded days the two lists are compared once: "
+    "the spread stays if it swings less and earns at least as much for the swing it takes. "
+    "Kept apart from the $100 account above.</p>"
+)
+INTROS = {
+    "trial13": INTRO_TRIAL13,
+    "trial14": INTRO_TRIAL14,
+    "trial15": INTRO_TRIAL15,
+    "trial21": INTRO_TRIAL21,
+}
 INTRO_STOPPED = (
     '<p class="muted small">Stopped by the owner on 2026-10-29: everything held is sold and '
     "nothing is bought until the next trial starts. Its own $100,000 Alpaca paper account; "
@@ -1206,10 +1245,60 @@ def render_trial15(b: dict[str, Any]) -> str:
     return "".join(out)
 
 
+def render_trial21(b: dict[str, Any]) -> str:
+    """The latest 20 picks by sector, the last graded day and the two lists side by side."""
+    t21 = b.get("trial21") or {}
+    out = []
+    latest = t21.get("latest")
+    if latest:
+        by: dict[str, list[str]] = {}
+        for p in latest.get("picks", []):
+            by.setdefault(str(p.get("sector") or "Unknown"), []).append(str(p["symbol"]))
+        names = "; ".join(f"{_e(g)}: {_e(', '.join(syms))}" for g, syms in by.items())
+        out.append(f"<p>Picks for {_e(str(latest['session']))}: {names or 'none'}.</p>")
+    day = t21.get("last_day")
+    if day:
+        graded = [g for g in day.get("picks", []) if g.get("hit") is not None]
+        hits = sum(1 for g in graded if g["hit"])
+        nets = [float(g["net"]) for g in graded]
+        edge = _pct(sum(nets) / len(nets)) if nets else "n/a"
+        out.append(
+            f"<p>Picks of {_e(str(day['session']))}, after costs: together {edge} against "
+            f"SPY; {hits} of {len(graded)} beat it.</p>"
+        )
+    c = t21.get("compare") or {}
+    if c.get("sessions"):
+        a, t5 = c["spread"], c["top5"]
+
+        def swing(x: dict[str, Any]) -> str:
+            return "n/a" if x.get("swing") is None else f"{float(x['swing']):.2%}"
+
+        verdict = f"The line is read once, after {c['needed']} days."
+        if c.get("keep") is not None:
+            verdict = (
+                "Read on those days: the spread stays."
+                if c["keep"]
+                else "Read on those days: the spread did not pass its line."
+            )
+        n = int(c["sessions"])
+        out.append(
+            f"<p>Over the same {n} graded day{'' if n == 1 else 's'} the 20 average "
+            f"{_pct(a['avg_edge'])} a day against SPY with a daily swing of {swing(a)}; the "
+            f"top 5 average {_pct(t5['avg_edge'])} with a swing of {swing(t5)}. {verdict}</p>"
+        )
+    else:
+        out.append('<p class="muted small">No day graded for both lists yet.</p>')
+    return "".join(out)
+
+
 def render_big_paper(data: dict[str, Any]) -> str:
     b = data.get("big_paper") or {}
     c = b.get("curve") or {"dates": [], "series": {}}
     intro = INTRO_STOPPED if b.get("stopped") else INTROS.get(str(b.get("strategy")), INTRO_TRIAL12)
+    if b.get("strategy") == "trial21" and not b.get("stopped"):
+        intro += render_trial21(b)
+        intro += '<p class="muted small">The top 5 list, still graded every day:</p>'
+        intro += render_trial15(b)
     if b.get("strategy") == "trial15" and not b.get("stopped"):
         intro += render_trial15(b)
     if not c["dates"]:

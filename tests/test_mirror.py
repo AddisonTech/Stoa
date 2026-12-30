@@ -153,8 +153,9 @@ def test_the_shipped_config_mirrors_trial_15_on_paper() -> None:
     assert s.usd100.mirror and not s.stop.usd100 and s.mode == "paper"
     assert s.usd100.picks_path == "big-paper/trial15/picks"
     assert s.usd100.branch == "stoa-state" and s.usd100.state_branch_dir == Path("state-branch")
-    # trial 15 and the big account are untouched
-    assert s.big_paper.strategy == "trial15" and not s.stop.big_paper and s.stop.shadow
+    # The big account buys trial 21's 20 since 2026-12-30; trial 15's top 5 is still saved
+    # where the mirror reads it.
+    assert s.big_paper.strategy == "trial21" and not s.stop.big_paper and s.stop.shadow
 
 
 # ---- sells, then buys, at equal weight with 2% in cash ----------------------------------------

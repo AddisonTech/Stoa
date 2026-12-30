@@ -383,6 +383,8 @@ To check them on the Dell, `powershell -NoProfile -ExecutionPolicy Bypass -File 
 
 ## 13c. Trial 15: the owner's brain, 5 picks a day
 
+Since 2026-12-30 the account buys trial 21's 20 picks instead (section 13g). Everything below still runs: the top 5 is still listed, graded, reviewed and mirrored by the $100 account.
+
 Registered 2026-10-29 (spec `557c95176a137379`, docs/DECISIONS.md "Trial 15"), `big_paper.strategy: trial15`, `big_paper.idle_money: cash`.
 
 **The day.**
@@ -453,6 +455,18 @@ Pre-registered 2026-11-16 (docs/DECISIONS.md, "Trial 17"). Code in `stoa/filings
 7. `python -m stoa.filings trial todo`, then `python -m stoa.filings tag data/filings/results/tag_todo.parquet` (the local model on the GPU; quintile 5 first), then `preregister b` and `trial b`.
 
 Claude never reads a historical filing. Check the parser and the reader by counts, lengths and the made-up passages in `stoa/filings/tagcheck.py`, never by printing filing text.
+
+## 13g. Trial 21: the same brain, spread out
+
+Decided 2026-12-30 (spec `712a18c91e04938c`, docs/DECISIONS.md "Trial 21"), `big_paper.strategy: trial21`, `big_paper.idle_money: cash`. The day is trial 15's (section 13c) with one difference at 9:00 am: the account buys the top 20 by conviction with at most 4 from one sector, at (equity x 0.98) / 20 each, instead of the top 5.
+
+- **9:00 am picks.** The alert lists the 20 buys and how many came from each sector. The first run writes trial 21's rules to the registry and says so in the alert. Trial 15's top 5 is still saved to `big-paper/trial15/picks/`, so its grades, the nightly review, the learner's shadow and the $100 mirror (section 13d) carry on unchanged.
+- **9:45 am.** Up to 20 sales and 20 buys. The kill switch and the price sanity check are the only rails, as in trial 15.
+- **5:15 pm summary.** Trial 21's lines come first: today's 20 together against SPY, yesterday's 20 graded after costs, and the two lists side by side over the sessions graded for both. After 20 such sessions the line is read once and the summary says whether the spread stays. The top 5 list's own lines follow.
+
+**Files on the state branch** (`big-paper/trial21/`): `picks/<session>.json` and `days.jsonl`.
+
+**Going back.** Set `big_paper.strategy: trial15`, as its own recorded decision. The next 9:00 am run sells what is not in the top 5 and buys the 5 at a fifth each.
 
 ## 14. Changing settings
 
