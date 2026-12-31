@@ -1,0 +1,57 @@
+{
+ "status": "read",
+ "note": "14 new, 0 failed",
+ "spent_usd": 0.0017578150000000002,
+ "by_symbol": {
+  "ADI": {
+   "sentiment": 0.3,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "HOOD": {
+   "sentiment": 0.0,
+   "materiality": 0.1,
+   "items": 1.0
+  },
+  "HUT": {
+   "sentiment": 0.5,
+   "materiality": 0.4,
+   "items": 1.0
+  },
+  "INTC": {
+   "sentiment": 0.1,
+   "materiality": 0.45,
+   "items": 1.0
+  },
+  "KLAC": {
+   "sentiment": -0.4,
+   "materiality": 0.5,
+   "items": 1.0
+  },
+  "META": {
+   "sentiment": -0.125,
+   "materiality": 0.325,
+   "items": 4.0
+  },
+  "MSTR": {
+   "sentiment": -0.5,
+   "materiality": 0.7,
+   "items": 1.0
+  },
+  "MU": {
+   "sentiment": 0.0,
+   "materiality": 0.3,
+   "items": 1.0
+  },
+  "RGTI": {
+   "sentiment": 0.4,
+   "materiality": 0.35,
+   "items": 1.0
+  },
+  "SHAZ": {
+   "sentiment": 0.55,
+   "materiality": 0.6499999999999999,
+   "items": 2.0
+  }
+ }
+}
