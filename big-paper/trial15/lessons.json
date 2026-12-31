@@ -14,14 +14,14 @@
    "rule_due": false
   },
   "no_news": {
-   "count": 14,
+   "count": 16,
    "words": "there was no news behind it that day",
    "examples": [
-    "2026-12-21 AAOI -8.82%",
-    "2026-12-22 AAOI -0.54%",
     "2026-12-24 FCEL -2.44%",
     "2026-12-28 SITM -4.42%",
-    "2026-12-29 QBTS -3.51%"
+    "2026-12-29 QBTS -3.51%",
+    "2026-12-30 CRWV -5.10%",
+    "2026-12-30 AAOI -1.90%"
    ],
    "rule": "need_news",
    "rule_due": true
@@ -40,14 +40,14 @@
    "rule_due": false
   },
   "noise": {
-   "count": 31,
+   "count": 33,
    "words": "a normal day's wobble for a stock this jumpy",
    "examples": [
-    "2026-12-28 COHR -0.87%",
-    "2026-12-29 IONQ -2.38%",
     "2026-12-29 ORCL -1.41%",
     "2026-12-29 MU -3.47%",
-    "2026-12-29 MSTR -0.27%"
+    "2026-12-29 MSTR -0.27%",
+    "2026-12-30 ORCL -2.03%",
+    "2026-12-30 BE -1.28%"
    ],
    "rule": "skip_volatile",
    "rule_due": true
@@ -77,7 +77,7 @@
   }
  },
  "claude": {
-  "read": 86,
+  "read": 88,
   "right": 49
  },
  "reviewed_days": [
@@ -112,6 +112,7 @@
   "2026-12-23",
   "2026-12-24",
   "2026-12-28",
-  "2026-12-29"
+  "2026-12-29",
+  "2026-12-30"
  ]
 }
